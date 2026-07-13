@@ -1,174 +1,141 @@
-# Hands-On Tutorial: Low-Code Quantum Application Development — From Visual Modeling to Execution
+# Hands-On Tutorial: Low-Code Quantum Application Development — From Visual Modeling to Execution Part 2
 
+This practical session guides participants through the end-to-end lifecycle of a quantum application using the Qonstruct framework. The tutorial emphasizes a **visual, model-driven quantum model**, where participants design quantum algorithms using a low-code environment and execute them via automated compilation and quantum middleware.
 
----
-
-## Setup
-
-This guide explains how to deploy the Quantum Low-Code Modeler using Docker and run a QAOA-based workflow.
-
-All required components are provided as Docker containers and started using the supplied `docker-compose` file.
+Participants will explore how high-level quantum models are transformed into executable circuits and deployed on quantum backends without requiring direct circuit-level programming.
 
 ---
 
-## 1. Prepare the Environment
+## Architectural Components
 
-Open the `docker` directory and update the `.env` file:
+The underlying framework consists of three integrated core services:
 
-```
-PUBLIC_HOSTNAME=<your-public-ip>
-```
-
-Important: Use a publicly reachable IP address. Do not use `localhost`.
+* **Quantum Low-Code Modeler:** A web-based graphical workspace enabling collaborative visual modeling of quantum algorithms. It allows users to define quantum workflows at a high level of abstraction instead of manually specifying quantum circuits.
+* **Backend Transformation Service:** A compiler engine that validates visual quantum models and automatically transforms them into executable quantum circuits (OpenQASM3) or workflows.
+* **Qunicorn:** A middleware layer for orchestrating execution of quantum circuits across heterogeneous quantum cloud providers and simulators.
 
 ---
 
-## 2. Start the Components
+## Step 1: Initialize the Services
 
-Run the following commands from the `docker` directory:
+Execute the following commands in your terminal to launch the containerized infrastructure:
 
-```
-docker-compose pull
-docker-compose up --build
+```bash
+git clone https://github.com/LaviniaStiliadou/2026-quantics.git
+cd docker
+docker-compose up -d
 ```
 
-Wait until all containers are running. This may take several minutes.
+---
+
+## Step 2: Access the Workspace Layout
+
+Open your primary web browser window and navigate to the application ecosystem endpoint:
+
+**URL:** `http://localhost:4242`
+
+The interface will initialize with the default visual modeling canvas.
+![Modeler Initial](docs/graphics/0_ModelerOverview.png)
 
 ---
 
-## 3. Open the Modeler
+## Step 3: Simulate Multi-Role Environments
 
-Open the following URL:
+To demonstrate collaborative software engineering across different domain roles (e.g., a business analyst and a hardware expert), open a second browser tab or an incognito window pointing to the same endpoint:
 
-http://localhost:4242
+`http://localhost:4242`
 
-You should see the Modeler start screen:
+Access the workspace configuration settings panel in this second tab and switch its active profile layout to **Expert Mode**. This unlocks advanced node properties and deeper register structures.
 
-![Modeler Initial](docs/graphics/Bild1.png)
+![Modeler Initial](docs/graphics/1_ConfigureExpertMode.png)
+---
 
-The Modeler is pre-configured with:
+## Step 4: Initialize Real-Time Collaboration & Synchronization
 
-- endpoints for the low-code backend  
-- OpenTOSCA ecosystem workflow  
-- QRM repository  
+On both active browser tabs, navigate to the **Experience Mode** menu and enable **Collaboration Mode**.
 
-Open the Configuration menu in the toolbar and enter your OpenAI token.
+The underlying framework will instantly synchronize the shared state machine. You will observe concurrent workspace telemetry displaying multi-user sessions and real-time cursor tracking across both design interfaces.
+![Enable Collaboration](docs/graphics/2_EnableCollaboration.png)
 
 ---
 
-## 4. Select an Algorithm
+## Step 5: Define State Domain Boundaries
 
-Open the Algorithm Selection view:
+In the first browser tab, open the **Boundary Elements** component drawer on the left structural palette.
 
-![Algorithm Selection](docs/graphics/Bild2.png)
+Drag a **Prepare State** element block onto the central modeling grid space.
 
-Read the information provided:
+Observe how the block instantly appears in the second browser tab via real-time synchronization.
+![Prepare State](docs/graphics/3_PrepareState.png)
 
-![Notes](docs/graphics/Bild3.png)
-
-Enter the following problem description:
-
-```
-I have five locations connected by roads. I want to split the locations into two groups so that as many roads as possible go between the groups.
-```
-
-![Problem Input](docs/graphics/Bild4.png)
-
-Continue to the next step.
+> 💡 **Note:** If you prefer to bypass manual component mapping at any point, you can directly upload the validated baseline file from the repository via `models/grover.json`.
 
 ---
 
-## 5. Inspect the Pattern Graph
+## Step 6: Append Algorithmic Operators
 
-Click on "Pattern Graph":
+Expand the **Operators** drawer hierarchy and locate the **Quantum Operators** sub-category layout.
 
-![Pattern Graph](docs/graphics/Bild5.png)
+Drag the **Oracle** and **Grover Diffuser** modules onto the canvas workspace.
 
-Scroll to review the listed components and information, then return using the Back button.
+Connect the structural output node from the **State Preparation** module into the input nodes of the subsequent quantum operators.
 
----
-
-## 6. Select the Template
-
-Click on "Select Template":
-
-![Select Template](docs/graphics/Bild6.png)
-
-Select the QAOA template.
-
-This template is also available as `docs/model.json`.
-
-![Template](docs/graphics/Bild7.png)
+![Oracle](docs/graphics/4_Grover.png)
 
 ---
 
-## 7. Transform the Model
+## Step 7: Concurrent Parameter Injection & Measurement
 
-Click on "Transform Model":
+Return to the **Boundary Elements** menu and append a trailing **Measurement** block to the execution chain.
 
-![Transform](docs/graphics/Bild8.png)
+Wire the output of the **Diffuser** block to the input entry of the **Measurement** node.
 
-A validation warning may appear:
+To experience the collaborative synchronization, use your second browser tab (**Expert Mode**) to click on the components and specify the quantum register sizing and your designated oracle search parameters within the properties panel.
 
-![Warning](docs/graphics/Bild9.png)
+Watch your first browser tab automatically update to reflect these structural attribute adjustments.
+![Measurement](docs/graphics/5_Measurement.png)
+---
 
-This warning is expected. QAOA automatically adapts to the number of nodes, and the backend configures measurement of all qubits, so no manual specification is required.
+## Step 8: Trigger the Model-to-Code Transformation
+
+Select the **Send to Backend** execution action trigger located on the top application toolbar.
+
+The transformation engine will validate the schema. Click **Continue** to progress past non-blocking verification or optimization notices.
+
+Define **OpenQASM3** as your programmatic compilation target format.
+![Validation](docs/graphics/7_SendToBackendOpenqasm.png)
 
 ---
 
-## 8. Select and Deploy the Workflow
+## Step 9: Queue and Orchestrate Deployment
 
-Select a workflow:
+Navigate to the **History** workspace module to review generated build artifacts.
 
-![Workflow](docs/graphics/Bild10.png)
+Locate your newly compiled OpenQASM3 sequence matrix and select **Execute Circuit**.
 
-Go to History. The top entry is the most recent transformation.
+Advance through the structural blue prompt indicators to hand off the execution configuration safely to the Qunicorn service router.
+![Download Result](docs/graphics/10_ExecutionStart.png)
+![Download Result](docs/graphics/11_QunicornDeployment.png)
+![Download Result](docs/graphics/12_QunicornDeployment2.png)
+---
 
-Click on Deploy:
+## Step 10: Analyze Hardware Target Output
 
-![Deploy](docs/graphics/Bild11.png)
+Once the runtime pipeline tasks finish processing inside the middleware execution queue, the interface displays the return registers.
 
-Deployment may take some time.
+The peak value amplification verifies successful tracking of the target data element ( |1\rangle ), completing the low-code example.
+![Result](docs/graphics/13_QunicornExecutionResult.png)
 
 ---
 
-## 9. Execute the Workflow in Camunda
-
-Open:
-
-http://localhost:8090
-
-Log in using the following credentials:
-
-```
-user: demo
-password: demo
-```
-
-Open the Tasklist, select the process, and enter your IP address:
-
-![Task Run](docs/graphics/Bild12.png)
-
-Click Run.
-
----
-
-## 10. View the Result
-
-Open the Camunda Cockpit.
-
-The result includes the objective function value. In this example, the value is:
-
-```
-5
-```
-![Final Result](docs/graphics/Bild13.png)
----
-
-
+# Legal Notices
 
 ## Disclaimer of Warranty
-Unless required by applicable law or agreed to in writing, Licensor provides the Work (and each Contributor provides its Contributions) on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied, including, without limitation, any warranties or conditions of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A PARTICULAR PURPOSE. You are solely responsible for determining the appropriateness of using or redistributing the Work and assume any risks associated with Your exercise of permissions under this License.
+
+Unless required by applicable law or agreed to in writing, Licensor provides the Work (and each Contributor provides its Contributions) on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied, including, without limitation, any warranties or conditions of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A PARTICULAR PURPOSE.
+You are solely responsible for determining the appropriateness of using or redistributing the Work and assume any risks associated with Your exercise of permissions under this License.
 
 ## Haftungsausschluss
-Dies ist ein Forschungsprototyp. Die Haftung für entgangenen Gewinn, Produktionsausfall, Betriebsunterbrechung, entgangene Nutzungen, Verlust von Daten und Informationen, Finanzierungsaufwendungen sowie sonstige Vermögens- und Folgeschäden ist, außer in Fällen von grober Fahrlässigkeit, Vorsatz und Personenschäden, ausgeschlossen.
+
+Dies ist ein Forschungsprototyp.
+Die Haftung für entgangenen Gewinn, Produktionsausfall, Betriebsunterbrechung, entgangene Nutzungen, Verlust von Daten und Informationen, Finanzierungsaufwendungen sowie sonstige Vermögens- und Folgeschäden ist, außer in Fällen von grober Fahrlässigkeit, Vorsatz und Personenschäden, ausgeschlossen.

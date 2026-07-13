@@ -1,11 +1,15 @@
 services:
+  camunda-engine:
+    image: planqk/camunda-process-view-plugins:v1.0.2
+    ports:
+      - 8090:8080
   backend:
     image: stiliala/collaboration-backend:latest
     ports:
       - "1234:1234"
 
   frontend:
-    image: stiliala/frontend:latest
+    image: stiliala/collaboration-frontend:latest
     env_file:
       - .env
     volumes:
@@ -108,7 +112,7 @@ services:
 
   ## Low-Code 
   leqo-backend:
-    image: ghcr.io/leqo-framework/leqo-backend:main
+    image: stiliala/leqo-backend:latest
     environment:
       POSTGRES_USER: leqo
       POSTGRES_PASSWORD: unsave_passwd
