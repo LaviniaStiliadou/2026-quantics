@@ -1,4 +1,4 @@
-# Hands-On Tutorial: Low-Code Quantum Application Development — From Visual Modeling to Execution
+# Hands-On Tutorial: Low-Code Quantum Application Development — From Visual Modeling to Execution Part 1
 
 This practical session guides participants through the end-to-end lifecycle of a quantum application using the Qonstruct framework. The tutorial emphasizes a **visual, model-driven quantum model**, where participants design quantum algorithms using a low-code environment and execute them via automated compilation and quantum middleware.
 
@@ -37,38 +37,137 @@ Open your primary web browser window and navigate to the application ecosystem e
 The interface will initialize with the default visual modeling canvas.
 ![Modeler Initial](docs/graphics/0_ModelerOverview.png)
 
----
-
-## Step 3: Simulate Multi-Role Environments
-
-To demonstrate collaborative software engineering across different domain roles (e.g., a business analyst and a hardware expert), open a second browser tab or an incognito window pointing to the same endpoint:
-
-`http://localhost:4242`
-
-Access the workspace configuration settings panel in this second tab and switch its active profile layout to **Expert Mode**. This unlocks advanced node properties and deeper register structures.
-
-![Modeler Initial](docs/graphics/1_ConfigureExpertMode.png)
----
-
-## Step 4: Initialize Real-Time Collaboration & Synchronization
-
-On both active browser tabs, navigate to the **Experience Mode** menu and enable **Collaboration Mode**.
-
-The underlying framework will instantly synchronize the shared state machine. You will observe concurrent workspace telemetry displaying multi-user sessions and real-time cursor tracking across both design interfaces.
-![Enable Collaboration](docs/graphics/2_EnableCollaboration.png)
+> 💡 **Note:** If you prefer to bypass manual component mapping at any point, you can directly upload the validated baseline file from the repository via `models/groverCircuit.json`.
 
 ---
 
-## Step 5: Define State Domain Boundaries
+## Step 3: Create the Initial Quantum Register
 
-In the first browser tab, open the **Boundary Elements** component drawer on the left structural palette.
+We will implement Grover's Search Algorithm using three qubits.
 
-Drag a **Prepare State** element block onto the central modeling grid space.
+1. In the left toolbox, expand Circuit Primitives.
+2. Drag three Qubit elements onto the modeling canvas.
 
-Observe how the block instantly appears in the second browser tab via real-time synchronization.
-![Prepare State](docs/graphics/3_PrepareState.png)
+![Modeler Initial](docs/graphics/Part1_Qubits.png)
 
-> 💡 **Note:** If you prefer to bypass manual component mapping at any point, you can directly upload the validated baseline file from the repository via `models/grover.json`.
+3. Under Circuit Primitives → Basis Change, locate the Hadamard (H) gate.
+4. Drag one Hadamard gate onto the canvas.
+5. Connect each qubit to its corresponding Hadamard gate.
+
+![Hadamard](docs/graphics/Part1_Hadamard.png)
+
+At this point, each qubit is placed into an equal superposition, creating the initial search space.
+
+
+## Step 4: Build the Oracle
+
+In this example, the marked (target) state is |000⟩.
+
+1. Open Circuit Primitives → Pauli Gates.
+2. Drag three Pauli-X (X) gates
+3. Connect the Hadamard gates to the Pauli-X gates.
+
+![Oracle Start](docs/graphics/Part1_OracleStart.png)
+
+4. Open Circuit Primitives → Multi-Control Gates.
+5. Drag an MCMT gate onto the canvas.
+6. Configure the gate with the following properties:
+- Operation (U): Z
+- Number of Controls: 2
+- Number of Targets: 1
+- Connect the three qubits to the MCMT gate.
+
+![MCMT Gate](docs/graphics/Part1_MCMT.png)
+
+7. Add another Pauli-X gate to each qubit.
+8. Connect the outputs of the MCMT gate to these X gates.
+
+![Oracle complete](docs/graphics/Part1_OracleComplete.png)
+
+The oracle is now complete and marks the state |000⟩ by applying a phase inversion.
+
+## Step 5: Build the Diffusion Operator
+
+The diffusion operator amplifies the probability of measuring the marked state.
+
+1. Add a Hadamard gate to the canvas so connect the output of the X gate with a Hadamard gate.
+2. Add the MCMT Gate
+3. Configure it as follows:
+- Operation (U): Z
+- Number of Controls: 2
+- Number of Targets: 1
+- Connect all three qubits to the gate.
+4. Add another Pauli-X gate and connect it with the outputs of the MCMT gate.
+5. Follow each X gate with a Hadamard gate.
+
+The diffusion operator is now complete.
+![Oracle complete](docs/graphics/Part1_DiffusionComplete.png)
+
+## Step 6: Merge the Qubit Paths
+
+To reduce the number of blocks, we merge the three qubits into one quantum register.
+
+1. Open Circuit Primitives and under Utilities you find the Merger.
+2. Drag a Merge element onto the canvas.
+3. Right click on the element and click on add input.
+3. Connect the outputs of the three qubit paths to the Merge element.
+![Oracle complete](docs/graphics/Part1_Merger.png)
+
+## Step 7: Measure the Result
+Open Boundary Elements.
+Navigate to the Quantum to Classical subcategory and drag a Measurement element onto the canvas.
+Connect the output of the Merge element to the Measurement element.
+
+The circuit is now complete. After execution, the measurement should return the marked state |000⟩ with a high probability, demonstrating the successful operation of Grover's search algorithm.
+
+![Oracle complete](docs/graphics/Part1_complete.png)
+
+
+## Step 8: Trigger the Model-to-Code Transformation
+
+Select the **Send to Backend** execution action trigger located on the top application toolbar.
+
+The transformation engine will validate the schema. Click **Continue** to progress past non-blocking verification or optimization notices.
+
+Define **OpenQASM3** as your programmatic compilation target format.
+![Validation](docs/graphics/Part1_Backend2.png)
+
+---
+
+## Step 9: Queue and Orchestrate Deployment
+
+Navigate to the **History** workspace module to review generated build artifacts.
+
+Locate your newly compiled OpenQASM3 sequence matrix and select **Execute Circuit**.
+
+Advance through the structural blue prompt indicators to hand off the execution configuration safely to the Qunicorn service router.
+![Download Result](docs/graphics/Part1_Backend3.png)
+![Download Result](docs/graphics/Part1_Backend4.png)
+---
+
+## Step 10: Analyze Hardware Target Output
+
+Once the runtime pipeline tasks finish processing inside the middleware execution queue, the interface displays the return registers.
+
+The peak value amplification verifies successful tracking of the target data element ( |000\rangle ), completing the low-code example.
+![Result](docs/graphics/Part1_Backend45png.png)
+
+---
+
+# Legal Notices
+
+## Disclaimer of Warranty
+
+Unless required by applicable law or agreed to in writing, Licensor provides the Work (and each Contributor provides its Contributions) on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied, including, without limitation, any warranties or conditions of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A PARTICULAR PURPOSE.
+You are solely responsible for determining the appropriateness of using or redistributing the Work and assume any risks associated with Your exercise of permissions under this License.
+
+## Haftungsausschluss
+
+Dies ist ein Forschungsprototyp.
+Die Haftung für entgangenen Gewinn, Produktionsausfall, Betriebsunterbrechung, entgangene Nutzungen, Verlust von Daten und Informationen, Finanzierungsaufwendungen sowie sonstige Vermögens- und Folgeschäden ist, außer in Fällen von grober Fahrlässigkeit, Vorsatz und Personenschäden, ausgeschlossen.
+
+
+
 
 ---
 
