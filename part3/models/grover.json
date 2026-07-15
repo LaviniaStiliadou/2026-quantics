@@ -4,9 +4,9 @@
     "name": "My Model",
     "description": "This is a model.",
     "author": "",
-    "containsPlaceholder": false,
-    "id": "flow-1783942326599",
-    "timestamp": "2026-07-13T11:32:06.599Z"
+    "containsPlaceholder": true,
+    "id": "flow-1784129067827",
+    "timestamp": "2026-07-15T15:24:27.827Z"
   },
   "nodes": [
     {
@@ -128,8 +128,8 @@
     }
   ],
   "viewport": {
-    "x": 221.5,
-    "y": -13,
-    "zoom": 1
+    "x": 2.5,
+    "y": 254.5,
+    "zoom": 0.5
   }
 }

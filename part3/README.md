@@ -40,7 +40,7 @@ The interface will initialize with the default visual modeling canvas.
 ---
 ## Step 3: Import the Model
 
-In the toolbar, click the **Folder** icon and select **Import File**. Choose the provided `model.json` file to load the preconfigured quantum model into the editor.
+In the toolbar, click the **Folder** icon and select **Import File**. Choose the provided `grover.json` file to load the preconfigured quantum model into the editor.
 
 ![Initial](docs/graphics/Part3_Initial.png)
 ---

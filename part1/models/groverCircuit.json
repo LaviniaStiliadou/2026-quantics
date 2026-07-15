@@ -5,8 +5,8 @@
     "description": "This is a model.",
     "author": "",
     "containsPlaceholder": false,
-    "id": "flow-1783942885861",
-    "timestamp": "2026-07-13T11:41:25.861Z"
+    "id": "flow-1784131155295",
+    "timestamp": "2026-07-15T15:59:15.295Z"
   },
   "nodes": [
     {
@@ -142,10 +142,10 @@
       "dragging": false
     },
     {
-      "id": "56e95cd8-214b-4faa-ac46-4a8174d5064d",
+      "id": "59339a6c-2429-4f09-96c9-2fad14554027",
       "type": "gateNode",
       "position": {
-        "x": 45,
+        "x": 105,
         "y": 45
       },
       "selected": false,
@@ -156,11 +156,11 @@
         "inputs": [
           {
             "id": "0a3ff8ab-96b8-4465-8560-21e1a3f110d3",
-            "edgeId": "59821c54-bd2c-40fe-9f13-42b9986937b6",
+            "edgeId": "cf484890-5f80-4efe-905d-13fde3640a8f",
             "identifiers": [
               "q668926"
             ],
-            "targetHandle": "quantumHandleGateInput056e95cd8-214b-4faa-ac46-4a8174d5064d"
+            "targetHandle": "quantumHandleGateInput059339a6c-2429-4f09-96c9-2fad14554027"
           }
         ],
         "outputs": [],
@@ -191,16 +191,16 @@
       "width": 110,
       "height": 110,
       "positionAbsolute": {
-        "x": 45,
+        "x": 105,
         "y": 45
       },
       "dragging": false
     },
     {
-      "id": "7c13b55c-f1db-4276-821f-8baa2dab74bb",
+      "id": "c3fa5763-e379-4052-b9e1-8110b6326b1e",
       "type": "gateNode",
       "position": {
-        "x": 45,
+        "x": 105,
         "y": 210
       },
       "selected": false,
@@ -211,11 +211,11 @@
         "inputs": [
           {
             "id": "9c4730c5-bd1e-45b2-8bfa-e1497abc1bb2",
-            "edgeId": "9c82930d-7371-4a69-842a-fcd79507bec7",
+            "edgeId": "5047508c-8fbe-4297-9192-1df59d8d23f6",
             "identifiers": [
               "q284871"
             ],
-            "targetHandle": "quantumHandleGateInput07c13b55c-f1db-4276-821f-8baa2dab74bb"
+            "targetHandle": "quantumHandleGateInput0c3fa5763-e379-4052-b9e1-8110b6326b1e"
           }
         ],
         "outputs": [],
@@ -246,16 +246,16 @@
       "width": 110,
       "height": 110,
       "positionAbsolute": {
-        "x": 45,
+        "x": 105,
         "y": 210
       },
       "dragging": false
     },
     {
-      "id": "da8b0765-b5a3-4aaf-ab6e-e1b9d974bf2f",
+      "id": "24ae76f7-9e76-4938-8242-976527755e56",
       "type": "gateNode",
       "position": {
-        "x": 45,
+        "x": 105,
         "y": 360
       },
       "selected": false,
@@ -266,11 +266,11 @@
         "inputs": [
           {
             "id": "2b7e8f03-7ec7-48d3-9ce1-c546568ba172",
-            "edgeId": "84071655-12d5-4f5c-b55f-7118603207d6",
+            "edgeId": "70e46e05-c96d-41f3-aa3e-28faeb059e2e",
             "identifiers": [
               "q230627"
             ],
-            "targetHandle": "quantumHandleGateInput0da8b0765-b5a3-4aaf-ab6e-e1b9d974bf2f"
+            "targetHandle": "quantumHandleGateInput024ae76f7-9e76-4938-8242-976527755e56"
           }
         ],
         "outputs": [],
@@ -301,16 +301,126 @@
       "width": 110,
       "height": 110,
       "positionAbsolute": {
-        "x": 45,
+        "x": 105,
         "y": 360
       },
       "dragging": false
     },
     {
-      "id": "ef7a38f7-224f-4d54-b78c-9b7d4e4fee58",
+      "id": "84f3950d-bf35-4d72-8098-34839b819313",
       "type": "gateNode",
       "position": {
-        "x": 300,
+        "x": 375,
+        "y": 360
+      },
+      "selected": false,
+      "selectable": true,
+      "draggable": true,
+      "data": {
+        "label": "X",
+        "inputs": [
+          {
+            "id": "24ae76f7-9e76-4938-8242-976527755e56",
+            "edgeId": "8458d02b-42f8-4236-815a-7e8126d7e398",
+            "identifiers": [
+              "q230627"
+            ],
+            "targetHandle": "quantumHandleGateInput084f3950d-bf35-4d72-8098-34839b819313"
+          }
+        ],
+        "outputs": [],
+        "children": [],
+        "implementation": "",
+        "implementationType": "",
+        "uncomputeImplementationType": "",
+        "uncomputeImplementation": "",
+        "completionGuaranteed": true,
+        "compactOptions": [
+          true,
+          false
+        ],
+        "description": "Pauli-X gate: flips the state.",
+        "icon": [
+          "pauliX.png",
+          "PaletteIcon_X_Beginner.png"
+        ],
+        "identifiers": [
+          "q230627"
+        ],
+        "inputTypes": [
+          "any"
+        ],
+        "outputTypes": [],
+        "parameter": "0"
+      },
+      "width": 110,
+      "height": 110,
+      "dragging": false,
+      "positionAbsolute": {
+        "x": 375,
+        "y": 360
+      }
+    },
+    {
+      "id": "a88873cb-45e4-4f93-9627-5615b11246ed",
+      "type": "gateNode",
+      "position": {
+        "x": 375,
+        "y": 210
+      },
+      "selected": false,
+      "selectable": true,
+      "draggable": true,
+      "data": {
+        "label": "X",
+        "inputs": [
+          {
+            "id": "c3fa5763-e379-4052-b9e1-8110b6326b1e",
+            "edgeId": "88b912cf-834e-4fa7-ac43-1a566e878974",
+            "identifiers": [
+              "q284871"
+            ],
+            "targetHandle": "quantumHandleGateInput0a88873cb-45e4-4f93-9627-5615b11246ed"
+          }
+        ],
+        "outputs": [],
+        "children": [],
+        "implementation": "",
+        "implementationType": "",
+        "uncomputeImplementationType": "",
+        "uncomputeImplementation": "",
+        "completionGuaranteed": true,
+        "compactOptions": [
+          true,
+          false
+        ],
+        "description": "Pauli-X gate: flips the state.",
+        "icon": [
+          "pauliX.png",
+          "PaletteIcon_X_Beginner.png"
+        ],
+        "identifiers": [
+          "q284871"
+        ],
+        "inputTypes": [
+          "any"
+        ],
+        "outputTypes": [],
+        "parameter": "0"
+      },
+      "width": 110,
+      "height": 110,
+      "positionAbsolute": {
+        "x": 375,
+        "y": 210
+      },
+      "dragging": false
+    },
+    {
+      "id": "3e7a4b2d-ee55-443e-8675-f21a7d96a76b",
+      "type": "gateNode",
+      "position": {
+        "x": 375,
         "y": 45
       },
       "selected": false,
@@ -320,12 +430,12 @@
         "label": "X",
         "inputs": [
           {
-            "id": "56e95cd8-214b-4faa-ac46-4a8174d5064d",
-            "edgeId": "b75663a8-db97-4524-a7de-f6a723b114bd",
+            "id": "59339a6c-2429-4f09-96c9-2fad14554027",
+            "edgeId": "c62a1ef4-0f9b-4f28-8065-2e2dc61a809d",
             "identifiers": [
               "q668926"
             ],
-            "targetHandle": "quantumHandleGateInput0ef7a38f7-224f-4d54-b78c-9b7d4e4fee58"
+            "targetHandle": "quantumHandleGateInput03e7a4b2d-ee55-443e-8675-f21a7d96a76b"
           }
         ],
         "outputs": [],
@@ -356,31 +466,47 @@
       "width": 110,
       "height": 110,
       "positionAbsolute": {
-        "x": 300,
+        "x": 375,
         "y": 45
       },
       "dragging": false
     },
     {
-      "id": "5685d6a6-7af6-4e89-aeda-d6851d0af0d9",
-      "type": "gateNode",
+      "id": "2abc883e-c5f1-4ec5-9b45-19e00a5d68f5",
+      "type": "mcmt-gate",
       "position": {
-        "x": 300,
-        "y": 210
+        "x": 765,
+        "y": 15
       },
       "selected": false,
       "selectable": true,
       "draggable": true,
       "data": {
-        "label": "X",
+        "label": "MCMT Gate",
         "inputs": [
           {
-            "id": "7c13b55c-f1db-4276-821f-8baa2dab74bb",
-            "edgeId": "14f672bc-1b87-43e5-a478-246c5041b413",
+            "id": "3e7a4b2d-ee55-443e-8675-f21a7d96a76b",
+            "edgeId": "5362ecaf-6476-44f0-b81c-7e81c6e01097",
+            "identifiers": [
+              "q668926"
+            ],
+            "targetHandle": "quantumHandleInput02abc883e-c5f1-4ec5-9b45-19e00a5d68f5"
+          },
+          {
+            "id": "a88873cb-45e4-4f93-9627-5615b11246ed",
+            "edgeId": "5a055790-3954-4fa3-9017-7e8bf6ea0cf4",
             "identifiers": [
               "q284871"
             ],
-            "targetHandle": "quantumHandleGateInput05685d6a6-7af6-4e89-aeda-d6851d0af0d9"
+            "targetHandle": "quantumHandleInput12abc883e-c5f1-4ec5-9b45-19e00a5d68f5"
+          },
+          {
+            "id": "84f3950d-bf35-4d72-8098-34839b819313",
+            "edgeId": "858e36ba-98a4-43d0-bd93-6352c4be402d",
+            "identifiers": [
+              "q230627"
+            ],
+            "targetHandle": "quantumHandleInput22abc883e-c5f1-4ec5-9b45-19e00a5d68f5"
           }
         ],
         "outputs": [],
@@ -391,37 +517,39 @@
         "uncomputeImplementation": "",
         "completionGuaranteed": true,
         "compactOptions": [
-          true,
-          false
+          false,
+          true
         ],
-        "description": "Pauli-X gate: flips the state.",
-        "icon": [
-          "pauliX.png",
-          "PaletteIcon_X_Beginner.png"
-        ],
+        "description": "Multi-Controlled Multi-Target Gate. Applies a base gate to multiple targets using multiple controls.",
+        "icon": "PaletteIcon_MCMT.png",
         "identifiers": [
-          "q284871"
+          "q230627"
         ],
         "inputTypes": [
+          "any",
+          "any",
           "any"
         ],
         "outputTypes": [],
-        "parameter": "0"
+        "parameter": 0,
+        "baseGate": "z",
+        "numControls": "2",
+        "numTargets": "1"
       },
-      "width": 110,
-      "height": 110,
+      "width": 320,
+      "height": 558,
       "positionAbsolute": {
-        "x": 300,
-        "y": 210
+        "x": 765,
+        "y": 15
       },
       "dragging": false
     },
     {
-      "id": "334dbd13-0964-4820-ac3c-5954ebcdf90d",
+      "id": "5ef6d766-b415-47e9-8269-c925ab6bba84",
       "type": "gateNode",
       "position": {
-        "x": 300,
-        "y": 360
+        "x": 1230,
+        "y": 45
       },
       "selected": false,
       "selectable": true,
@@ -430,12 +558,12 @@
         "label": "X",
         "inputs": [
           {
-            "id": "da8b0765-b5a3-4aaf-ab6e-e1b9d974bf2f",
-            "edgeId": "ca6dc4db-ffbe-4226-9c4e-9b996f01848d",
+            "id": "2abc883e-c5f1-4ec5-9b45-19e00a5d68f5",
+            "edgeId": "755bc14c-0b04-43ad-b45b-4e6366601465",
             "identifiers": [
               "q230627"
             ],
-            "targetHandle": "quantumHandleGateInput0334dbd13-0964-4820-ac3c-5954ebcdf90d"
+            "targetHandle": "quantumHandleGateInput05ef6d766-b415-47e9-8269-c925ab6bba84"
           }
         ],
         "outputs": [],
@@ -466,17 +594,457 @@
       "width": 110,
       "height": 110,
       "positionAbsolute": {
-        "x": 300,
+        "x": 1230,
+        "y": 45
+      },
+      "dragging": false
+    },
+    {
+      "id": "9edc0b5b-a74a-408d-99aa-9a480cbdc032",
+      "type": "gateNode",
+      "position": {
+        "x": 1230,
+        "y": 195
+      },
+      "selected": false,
+      "selectable": true,
+      "draggable": true,
+      "data": {
+        "label": "X",
+        "inputs": [
+          {
+            "id": "2abc883e-c5f1-4ec5-9b45-19e00a5d68f5",
+            "edgeId": "733cbf2d-cadb-4d71-8813-af2bce373496",
+            "identifiers": [
+              "q230627"
+            ],
+            "targetHandle": "quantumHandleGateInput09edc0b5b-a74a-408d-99aa-9a480cbdc032"
+          }
+        ],
+        "outputs": [],
+        "children": [],
+        "implementation": "",
+        "implementationType": "",
+        "uncomputeImplementationType": "",
+        "uncomputeImplementation": "",
+        "completionGuaranteed": true,
+        "compactOptions": [
+          true,
+          false
+        ],
+        "description": "Pauli-X gate: flips the state.",
+        "icon": [
+          "pauliX.png",
+          "PaletteIcon_X_Beginner.png"
+        ],
+        "identifiers": [
+          "q230627"
+        ],
+        "inputTypes": [
+          "any"
+        ],
+        "outputTypes": [],
+        "parameter": "0"
+      },
+      "width": 110,
+      "height": 110,
+      "positionAbsolute": {
+        "x": 1230,
+        "y": 195
+      },
+      "dragging": false
+    },
+    {
+      "id": "ff97b518-f14a-469f-a5d0-6460446bf35c",
+      "type": "gateNode",
+      "position": {
+        "x": 1230,
+        "y": 360
+      },
+      "selected": false,
+      "selectable": true,
+      "draggable": true,
+      "data": {
+        "label": "X",
+        "inputs": [
+          {
+            "id": "2abc883e-c5f1-4ec5-9b45-19e00a5d68f5",
+            "edgeId": "1e67b0fe-6d70-4ab9-9a28-71f972312d6d",
+            "identifiers": [
+              "q230627"
+            ],
+            "targetHandle": "quantumHandleGateInput0ff97b518-f14a-469f-a5d0-6460446bf35c"
+          }
+        ],
+        "outputs": [],
+        "children": [],
+        "implementation": "",
+        "implementationType": "",
+        "uncomputeImplementationType": "",
+        "uncomputeImplementation": "",
+        "completionGuaranteed": true,
+        "compactOptions": [
+          true,
+          false
+        ],
+        "description": "Pauli-X gate: flips the state.",
+        "icon": [
+          "pauliX.png",
+          "PaletteIcon_X_Beginner.png"
+        ],
+        "identifiers": [
+          "q230627"
+        ],
+        "inputTypes": [
+          "any"
+        ],
+        "outputTypes": [],
+        "parameter": "0"
+      },
+      "width": 110,
+      "height": 110,
+      "positionAbsolute": {
+        "x": 1230,
         "y": 360
       },
       "dragging": false
     },
     {
-      "id": "75138862-3ab7-4a94-a018-0f3e30713d38",
+      "id": "f42c9d96-fd89-4a3d-89ec-b63ac4315874",
+      "type": "gateNode",
+      "position": {
+        "x": 1575,
+        "y": 45
+      },
+      "selected": false,
+      "selectable": true,
+      "draggable": true,
+      "data": {
+        "label": "H",
+        "inputs": [
+          {
+            "id": "5ef6d766-b415-47e9-8269-c925ab6bba84",
+            "edgeId": "4ae9bc04-4171-4763-b3dc-428322095dd8",
+            "identifiers": [
+              "q230627"
+            ],
+            "targetHandle": "quantumHandleGateInput0f42c9d96-fd89-4a3d-89ec-b63ac4315874"
+          }
+        ],
+        "outputs": [],
+        "children": [],
+        "implementation": "",
+        "implementationType": "",
+        "uncomputeImplementationType": "",
+        "uncomputeImplementation": "",
+        "completionGuaranteed": true,
+        "compactOptions": [
+          true,
+          false
+        ],
+        "description": "Creates superposition.",
+        "icon": [
+          "hadamard.png",
+          "PaletteIcon_Hadamard_Beginner.png"
+        ],
+        "identifiers": [
+          "q230627"
+        ],
+        "inputTypes": [
+          "any"
+        ],
+        "outputTypes": [],
+        "parameter": "0"
+      },
+      "width": 110,
+      "height": 110,
+      "dragging": false,
+      "positionAbsolute": {
+        "x": 1575,
+        "y": 45
+      }
+    },
+    {
+      "id": "989e5c7c-1227-4802-9248-f3a6b04a5d70",
+      "type": "gateNode",
+      "position": {
+        "x": 1575,
+        "y": 195
+      },
+      "selected": false,
+      "selectable": true,
+      "draggable": true,
+      "data": {
+        "label": "H",
+        "inputs": [
+          {
+            "id": "9edc0b5b-a74a-408d-99aa-9a480cbdc032",
+            "edgeId": "007b343f-879a-493f-afbe-e739ab5fbd16",
+            "identifiers": [
+              "q230627"
+            ],
+            "targetHandle": "quantumHandleGateInput0989e5c7c-1227-4802-9248-f3a6b04a5d70"
+          }
+        ],
+        "outputs": [],
+        "children": [],
+        "implementation": "",
+        "implementationType": "",
+        "uncomputeImplementationType": "",
+        "uncomputeImplementation": "",
+        "completionGuaranteed": true,
+        "compactOptions": [
+          true,
+          false
+        ],
+        "description": "Creates superposition.",
+        "icon": [
+          "hadamard.png",
+          "PaletteIcon_Hadamard_Beginner.png"
+        ],
+        "identifiers": [
+          "q230627"
+        ],
+        "inputTypes": [
+          "any"
+        ],
+        "outputTypes": [],
+        "parameter": "0"
+      },
+      "width": 110,
+      "height": 110,
+      "positionAbsolute": {
+        "x": 1575,
+        "y": 195
+      },
+      "dragging": false
+    },
+    {
+      "id": "5bb6fdb5-1ebf-4850-9981-2c908ceb621a",
+      "type": "gateNode",
+      "position": {
+        "x": 1575,
+        "y": 360
+      },
+      "selected": false,
+      "selectable": true,
+      "draggable": true,
+      "data": {
+        "label": "H",
+        "inputs": [
+          {
+            "id": "ff97b518-f14a-469f-a5d0-6460446bf35c",
+            "edgeId": "3df89e11-c895-415e-a27f-d39ac9fe1775",
+            "identifiers": [
+              "q230627"
+            ],
+            "targetHandle": "quantumHandleGateInput05bb6fdb5-1ebf-4850-9981-2c908ceb621a"
+          }
+        ],
+        "outputs": [],
+        "children": [],
+        "implementation": "",
+        "implementationType": "",
+        "uncomputeImplementationType": "",
+        "uncomputeImplementation": "",
+        "completionGuaranteed": true,
+        "compactOptions": [
+          true,
+          false
+        ],
+        "description": "Creates superposition.",
+        "icon": [
+          "hadamard.png",
+          "PaletteIcon_Hadamard_Beginner.png"
+        ],
+        "identifiers": [
+          "q230627"
+        ],
+        "inputTypes": [
+          "any"
+        ],
+        "outputTypes": [],
+        "parameter": "0"
+      },
+      "width": 110,
+      "height": 110,
+      "positionAbsolute": {
+        "x": 1575,
+        "y": 360
+      },
+      "dragging": false
+    },
+    {
+      "id": "92f6dbe3-0129-402e-9abf-adb386d51a7f",
+      "type": "gateNode",
+      "position": {
+        "x": 1890,
+        "y": 45
+      },
+      "selected": false,
+      "selectable": true,
+      "draggable": true,
+      "data": {
+        "label": "X",
+        "inputs": [
+          {
+            "id": "f42c9d96-fd89-4a3d-89ec-b63ac4315874",
+            "edgeId": "a47a1eb6-210e-494b-8eb0-908dcea38f66",
+            "identifiers": [
+              "q230627"
+            ],
+            "targetHandle": "quantumHandleGateInput092f6dbe3-0129-402e-9abf-adb386d51a7f"
+          }
+        ],
+        "outputs": [],
+        "children": [],
+        "implementation": "",
+        "implementationType": "",
+        "uncomputeImplementationType": "",
+        "uncomputeImplementation": "",
+        "completionGuaranteed": true,
+        "compactOptions": [
+          true,
+          false
+        ],
+        "description": "Pauli-X gate: flips the state.",
+        "icon": [
+          "pauliX.png",
+          "PaletteIcon_X_Beginner.png"
+        ],
+        "identifiers": [
+          "q230627"
+        ],
+        "inputTypes": [
+          "any"
+        ],
+        "outputTypes": [],
+        "parameter": "0"
+      },
+      "width": 110,
+      "height": 110,
+      "positionAbsolute": {
+        "x": 1890,
+        "y": 45
+      },
+      "dragging": false
+    },
+    {
+      "id": "87a50fd9-25a1-48a8-b61b-950f50ab09cb",
+      "type": "gateNode",
+      "position": {
+        "x": 1890,
+        "y": 195
+      },
+      "selected": false,
+      "selectable": true,
+      "draggable": true,
+      "data": {
+        "label": "X",
+        "inputs": [
+          {
+            "id": "989e5c7c-1227-4802-9248-f3a6b04a5d70",
+            "edgeId": "317d1ea2-c7c0-458a-bccb-39eb3a753843",
+            "identifiers": [
+              "q230627"
+            ],
+            "targetHandle": "quantumHandleGateInput087a50fd9-25a1-48a8-b61b-950f50ab09cb"
+          }
+        ],
+        "outputs": [],
+        "children": [],
+        "implementation": "",
+        "implementationType": "",
+        "uncomputeImplementationType": "",
+        "uncomputeImplementation": "",
+        "completionGuaranteed": true,
+        "compactOptions": [
+          true,
+          false
+        ],
+        "description": "Pauli-X gate: flips the state.",
+        "icon": [
+          "pauliX.png",
+          "PaletteIcon_X_Beginner.png"
+        ],
+        "identifiers": [
+          "q230627"
+        ],
+        "inputTypes": [
+          "any"
+        ],
+        "outputTypes": [],
+        "parameter": "0"
+      },
+      "width": 110,
+      "height": 110,
+      "positionAbsolute": {
+        "x": 1890,
+        "y": 195
+      },
+      "dragging": false
+    },
+    {
+      "id": "42688e31-813a-45bc-a082-da65ae06cafa",
+      "type": "gateNode",
+      "position": {
+        "x": 1890,
+        "y": 360
+      },
+      "selected": false,
+      "selectable": true,
+      "draggable": true,
+      "data": {
+        "label": "X",
+        "inputs": [
+          {
+            "id": "5bb6fdb5-1ebf-4850-9981-2c908ceb621a",
+            "edgeId": "5fde717b-c3f5-40ae-9b0e-44a63fbb73aa",
+            "identifiers": [
+              "q230627"
+            ],
+            "targetHandle": "quantumHandleGateInput042688e31-813a-45bc-a082-da65ae06cafa"
+          }
+        ],
+        "outputs": [],
+        "children": [],
+        "implementation": "",
+        "implementationType": "",
+        "uncomputeImplementationType": "",
+        "uncomputeImplementation": "",
+        "completionGuaranteed": true,
+        "compactOptions": [
+          true,
+          false
+        ],
+        "description": "Pauli-X gate: flips the state.",
+        "icon": [
+          "pauliX.png",
+          "PaletteIcon_X_Beginner.png"
+        ],
+        "identifiers": [
+          "q230627"
+        ],
+        "inputTypes": [
+          "any"
+        ],
+        "outputTypes": [],
+        "parameter": "0"
+      },
+      "width": 110,
+      "height": 110,
+      "positionAbsolute": {
+        "x": 1890,
+        "y": 360
+      },
+      "dragging": false
+    },
+    {
+      "id": "12e26ce7-03fc-4871-9644-1386669ca426",
       "type": "mcmt-gate",
       "position": {
-        "x": 495,
-        "y": -15
+        "x": 2235,
+        "y": 15
       },
       "selected": false,
       "selectable": true,
@@ -485,28 +1053,28 @@
         "label": "MCMT Gate",
         "inputs": [
           {
-            "id": "ef7a38f7-224f-4d54-b78c-9b7d4e4fee58",
-            "edgeId": "dc103965-5aa8-4f25-bfbf-7d55d48d71db",
-            "identifiers": [
-              "q668926"
-            ],
-            "targetHandle": "quantumHandleInput075138862-3ab7-4a94-a018-0f3e30713d38"
-          },
-          {
-            "id": "5685d6a6-7af6-4e89-aeda-d6851d0af0d9",
-            "edgeId": "917d1ef3-202e-419e-9abc-ee3152297651",
-            "identifiers": [
-              "q284871"
-            ],
-            "targetHandle": "quantumHandleInput175138862-3ab7-4a94-a018-0f3e30713d38"
-          },
-          {
-            "id": "334dbd13-0964-4820-ac3c-5954ebcdf90d",
-            "edgeId": "d67eb545-b126-4454-9e5c-c0d46d75325a",
+            "id": "92f6dbe3-0129-402e-9abf-adb386d51a7f",
+            "edgeId": "3f90ebb7-5c43-40bd-bfbe-cb2868fa161b",
             "identifiers": [
               "q230627"
             ],
-            "targetHandle": "quantumHandleInput275138862-3ab7-4a94-a018-0f3e30713d38"
+            "targetHandle": "quantumHandleInput012e26ce7-03fc-4871-9644-1386669ca426"
+          },
+          {
+            "id": "87a50fd9-25a1-48a8-b61b-950f50ab09cb",
+            "edgeId": "ac52d6e5-e44d-4fce-a283-074dd6bbefab",
+            "identifiers": [
+              "q230627"
+            ],
+            "targetHandle": "quantumHandleInput112e26ce7-03fc-4871-9644-1386669ca426"
+          },
+          {
+            "id": "42688e31-813a-45bc-a082-da65ae06cafa",
+            "edgeId": "910d8fd8-fd61-478d-ba8a-c07b7e96f1c7",
+            "identifiers": [
+              "q230627"
+            ],
+            "targetHandle": "quantumHandleInput212e26ce7-03fc-4871-9644-1386669ca426"
           }
         ],
         "outputs": [],
@@ -538,17 +1106,17 @@
       },
       "width": 320,
       "height": 558,
+      "dragging": false,
       "positionAbsolute": {
-        "x": 495,
-        "y": -15
-      },
-      "dragging": false
+        "x": 2235,
+        "y": 15
+      }
     },
     {
-      "id": "7753ba1a-b882-4bc0-bc27-583bde43c8f2",
+      "id": "210c6cbc-38c8-4adc-8d88-05ff8028bf7e",
       "type": "gateNode",
       "position": {
-        "x": 900,
+        "x": 2730,
         "y": 45
       },
       "selected": false,
@@ -558,12 +1126,12 @@
         "label": "X",
         "inputs": [
           {
-            "id": "75138862-3ab7-4a94-a018-0f3e30713d38",
-            "edgeId": "a5e7d41b-238c-43bb-80be-e8b69583bfea",
+            "id": "12e26ce7-03fc-4871-9644-1386669ca426",
+            "edgeId": "2426e5fc-333e-419e-93fe-50f05b1def47",
             "identifiers": [
               "q230627"
             ],
-            "targetHandle": "quantumHandleGateInput07753ba1a-b882-4bc0-bc27-583bde43c8f2"
+            "targetHandle": "quantumHandleGateInput0210c6cbc-38c8-4adc-8d88-05ff8028bf7e"
           }
         ],
         "outputs": [],
@@ -594,17 +1162,17 @@
       "width": 110,
       "height": 110,
       "positionAbsolute": {
-        "x": 900,
+        "x": 2730,
         "y": 45
       },
       "dragging": false
     },
     {
-      "id": "ec4e3c41-e102-4df7-80a2-c2eecba78144",
+      "id": "71d0963a-1e7e-4a64-bccd-799bb62719fa",
       "type": "gateNode",
       "position": {
-        "x": 900,
-        "y": 210
+        "x": 2730,
+        "y": 225
       },
       "selected": false,
       "selectable": true,
@@ -613,12 +1181,12 @@
         "label": "X",
         "inputs": [
           {
-            "id": "75138862-3ab7-4a94-a018-0f3e30713d38",
-            "edgeId": "c16d88b3-5c01-45f7-88dc-730611627096",
+            "id": "12e26ce7-03fc-4871-9644-1386669ca426",
+            "edgeId": "bd917958-0993-42bb-b821-5e38fc851652",
             "identifiers": [
               "q230627"
             ],
-            "targetHandle": "quantumHandleGateInput0ec4e3c41-e102-4df7-80a2-c2eecba78144"
+            "targetHandle": "quantumHandleGateInput071d0963a-1e7e-4a64-bccd-799bb62719fa"
           }
         ],
         "outputs": [],
@@ -649,17 +1217,17 @@
       "width": 110,
       "height": 110,
       "positionAbsolute": {
-        "x": 900,
-        "y": 210
+        "x": 2730,
+        "y": 225
       },
       "dragging": false
     },
     {
-      "id": "3525a778-58ac-4ddf-8682-5f568e258c37",
+      "id": "40f258e0-5e76-44d1-8c29-0b4c7f4b356d",
       "type": "gateNode",
       "position": {
-        "x": 900,
-        "y": 345
+        "x": 2730,
+        "y": 390
       },
       "selected": false,
       "selectable": true,
@@ -668,12 +1236,12 @@
         "label": "X",
         "inputs": [
           {
-            "id": "75138862-3ab7-4a94-a018-0f3e30713d38",
-            "edgeId": "7cd71e52-05d6-46fc-b663-4868d54bcf67",
+            "id": "12e26ce7-03fc-4871-9644-1386669ca426",
+            "edgeId": "a60e6d13-3929-4501-9481-e9330353404e",
             "identifiers": [
               "q230627"
             ],
-            "targetHandle": "quantumHandleGateInput03525a778-58ac-4ddf-8682-5f568e258c37"
+            "targetHandle": "quantumHandleGateInput040f258e0-5e76-44d1-8c29-0b4c7f4b356d"
           }
         ],
         "outputs": [],
@@ -704,16 +1272,16 @@
       "width": 110,
       "height": 110,
       "positionAbsolute": {
-        "x": 900,
-        "y": 345
+        "x": 2730,
+        "y": 390
       },
       "dragging": false
     },
     {
-      "id": "6c6c8260-f546-451f-b40d-71e02c277503",
+      "id": "50041f66-c51a-4f77-95f9-c4dd819e22cc",
       "type": "gateNode",
       "position": {
-        "x": 1095,
+        "x": 3030,
         "y": 45
       },
       "selected": false,
@@ -723,12 +1291,67 @@
         "label": "H",
         "inputs": [
           {
-            "id": "7753ba1a-b882-4bc0-bc27-583bde43c8f2",
-            "edgeId": "f7fb9191-c75e-462f-ad60-190ac888ff7f",
+            "id": "210c6cbc-38c8-4adc-8d88-05ff8028bf7e",
+            "edgeId": "15db2f50-ae7b-4689-a566-b99f9f704e1d",
             "identifiers": [
               "q230627"
             ],
-            "targetHandle": "quantumHandleGateInput06c6c8260-f546-451f-b40d-71e02c277503"
+            "targetHandle": "quantumHandleGateInput050041f66-c51a-4f77-95f9-c4dd819e22cc"
+          }
+        ],
+        "outputs": [],
+        "children": [],
+        "implementation": "",
+        "implementationType": "",
+        "uncomputeImplementationType": "",
+        "uncomputeImplementation": "",
+        "completionGuaranteed": true,
+        "compactOptions": [
+          true,
+          false
+        ],
+        "description": "Creates superposition.",
+        "icon": [
+          "hadamard.png",
+          "PaletteIcon_Hadamard_Beginner.png"
+        ],
+        "identifiers": [
+          "q230627"
+        ],
+        "inputTypes": [
+          "any"
+        ],
+        "outputTypes": [],
+        "parameter": "0"
+      },
+      "width": 110,
+      "height": 110,
+      "dragging": false,
+      "positionAbsolute": {
+        "x": 3030,
+        "y": 45
+      }
+    },
+    {
+      "id": "1907b36e-3294-4954-8066-af235678634b",
+      "type": "gateNode",
+      "position": {
+        "x": 3030,
+        "y": 225
+      },
+      "selected": false,
+      "selectable": true,
+      "draggable": true,
+      "data": {
+        "label": "H",
+        "inputs": [
+          {
+            "id": "71d0963a-1e7e-4a64-bccd-799bb62719fa",
+            "edgeId": "72b51a57-bfc1-497e-992f-51dd722624a8",
+            "identifiers": [
+              "q230627"
+            ],
+            "targetHandle": "quantumHandleGateInput01907b36e-3294-4954-8066-af235678634b"
           }
         ],
         "outputs": [],
@@ -759,17 +1382,17 @@
       "width": 110,
       "height": 110,
       "positionAbsolute": {
-        "x": 1095,
-        "y": 45
+        "x": 3030,
+        "y": 225
       },
       "dragging": false
     },
     {
-      "id": "9923943a-3845-4ba1-b472-b1883a8a8ce4",
+      "id": "62359718-999b-4b5a-867a-274ba260d858",
       "type": "gateNode",
       "position": {
-        "x": 1095,
-        "y": 210
+        "x": 3030,
+        "y": 390
       },
       "selected": false,
       "selectable": true,
@@ -778,12 +1401,12 @@
         "label": "H",
         "inputs": [
           {
-            "id": "ec4e3c41-e102-4df7-80a2-c2eecba78144",
-            "edgeId": "776ed9f0-7e42-41d0-884b-b7735da2268a",
+            "id": "40f258e0-5e76-44d1-8c29-0b4c7f4b356d",
+            "edgeId": "1c151af2-3221-438e-8d27-3c07a8b5008c",
             "identifiers": [
               "q230627"
             ],
-            "targetHandle": "quantumHandleGateInput09923943a-3845-4ba1-b472-b1883a8a8ce4"
+            "targetHandle": "quantumHandleGateInput062359718-999b-4b5a-867a-274ba260d858"
           }
         ],
         "outputs": [],
@@ -814,640 +1437,17 @@
       "width": 110,
       "height": 110,
       "positionAbsolute": {
-        "x": 1095,
-        "y": 210
+        "x": 3030,
+        "y": 390
       },
       "dragging": false
     },
     {
-      "id": "1731f5bb-304f-41f5-93e4-e2abd40f7a6f",
-      "type": "gateNode",
-      "position": {
-        "x": 1095,
-        "y": 345
-      },
-      "selected": false,
-      "selectable": true,
-      "draggable": true,
-      "data": {
-        "label": "H",
-        "inputs": [
-          {
-            "id": "3525a778-58ac-4ddf-8682-5f568e258c37",
-            "edgeId": "9a8734af-a137-4b15-964a-8e1dd84d7a12",
-            "identifiers": [
-              "q230627"
-            ],
-            "targetHandle": "quantumHandleGateInput01731f5bb-304f-41f5-93e4-e2abd40f7a6f"
-          }
-        ],
-        "outputs": [],
-        "children": [],
-        "implementation": "",
-        "implementationType": "",
-        "uncomputeImplementationType": "",
-        "uncomputeImplementation": "",
-        "completionGuaranteed": true,
-        "compactOptions": [
-          true,
-          false
-        ],
-        "description": "Creates superposition.",
-        "icon": [
-          "hadamard.png",
-          "PaletteIcon_Hadamard_Beginner.png"
-        ],
-        "identifiers": [
-          "q230627"
-        ],
-        "inputTypes": [
-          "any"
-        ],
-        "outputTypes": [],
-        "parameter": "0"
-      },
-      "width": 110,
-      "height": 110,
-      "positionAbsolute": {
-        "x": 1095,
-        "y": 345
-      },
-      "dragging": false
-    },
-    {
-      "id": "195834ff-e717-49d9-b75d-cfd78141ef99",
-      "type": "gateNode",
-      "position": {
-        "x": 1275,
-        "y": 45
-      },
-      "selected": false,
-      "selectable": true,
-      "draggable": true,
-      "data": {
-        "label": "X",
-        "inputs": [
-          {
-            "id": "6c6c8260-f546-451f-b40d-71e02c277503",
-            "edgeId": "9aaf5231-7558-40fb-93e8-29a0927ac37d",
-            "identifiers": [
-              "q230627"
-            ],
-            "targetHandle": "quantumHandleGateInput0195834ff-e717-49d9-b75d-cfd78141ef99"
-          }
-        ],
-        "outputs": [],
-        "children": [],
-        "implementation": "",
-        "implementationType": "",
-        "uncomputeImplementationType": "",
-        "uncomputeImplementation": "",
-        "completionGuaranteed": true,
-        "compactOptions": [
-          true,
-          false
-        ],
-        "description": "Pauli-X gate: flips the state.",
-        "icon": [
-          "pauliX.png",
-          "PaletteIcon_X_Beginner.png"
-        ],
-        "identifiers": [
-          "q230627"
-        ],
-        "inputTypes": [
-          "any"
-        ],
-        "outputTypes": [],
-        "parameter": "0"
-      },
-      "width": 110,
-      "height": 110,
-      "positionAbsolute": {
-        "x": 1275,
-        "y": 45
-      },
-      "dragging": false
-    },
-    {
-      "id": "1a796c5e-f5b9-4bbc-979b-8073c39e02a4",
-      "type": "gateNode",
-      "position": {
-        "x": 1275,
-        "y": 210
-      },
-      "selected": false,
-      "selectable": true,
-      "draggable": true,
-      "data": {
-        "label": "X",
-        "inputs": [
-          {
-            "id": "9923943a-3845-4ba1-b472-b1883a8a8ce4",
-            "edgeId": "13319faa-24c2-419a-a374-407f960ea784",
-            "identifiers": [
-              "q230627"
-            ],
-            "targetHandle": "quantumHandleGateInput01a796c5e-f5b9-4bbc-979b-8073c39e02a4"
-          }
-        ],
-        "outputs": [],
-        "children": [],
-        "implementation": "",
-        "implementationType": "",
-        "uncomputeImplementationType": "",
-        "uncomputeImplementation": "",
-        "completionGuaranteed": true,
-        "compactOptions": [
-          true,
-          false
-        ],
-        "description": "Pauli-X gate: flips the state.",
-        "icon": [
-          "pauliX.png",
-          "PaletteIcon_X_Beginner.png"
-        ],
-        "identifiers": [
-          "q230627"
-        ],
-        "inputTypes": [
-          "any"
-        ],
-        "outputTypes": [],
-        "parameter": "0"
-      },
-      "width": 110,
-      "height": 110,
-      "positionAbsolute": {
-        "x": 1275,
-        "y": 210
-      },
-      "dragging": false
-    },
-    {
-      "id": "b0c30475-fbf1-4ce4-b083-c7b828068fee",
-      "type": "gateNode",
-      "position": {
-        "x": 1275,
-        "y": 345
-      },
-      "selected": false,
-      "selectable": true,
-      "draggable": true,
-      "data": {
-        "label": "X",
-        "inputs": [
-          {
-            "id": "1731f5bb-304f-41f5-93e4-e2abd40f7a6f",
-            "edgeId": "3e9d60a8-6039-4056-b13f-ec4ccda2414e",
-            "identifiers": [
-              "q230627"
-            ],
-            "targetHandle": "quantumHandleGateInput0b0c30475-fbf1-4ce4-b083-c7b828068fee"
-          }
-        ],
-        "outputs": [],
-        "children": [],
-        "implementation": "",
-        "implementationType": "",
-        "uncomputeImplementationType": "",
-        "uncomputeImplementation": "",
-        "completionGuaranteed": true,
-        "compactOptions": [
-          true,
-          false
-        ],
-        "description": "Pauli-X gate: flips the state.",
-        "icon": [
-          "pauliX.png",
-          "PaletteIcon_X_Beginner.png"
-        ],
-        "identifiers": [
-          "q230627"
-        ],
-        "inputTypes": [
-          "any"
-        ],
-        "outputTypes": [],
-        "parameter": "0"
-      },
-      "width": 110,
-      "height": 110,
-      "positionAbsolute": {
-        "x": 1275,
-        "y": 345
-      },
-      "dragging": false
-    },
-    {
-      "id": "cc8b568f-41df-4649-86b8-a4b075f389aa",
-      "type": "mcmt-gate",
-      "position": {
-        "x": 1485,
-        "y": 30
-      },
-      "selected": false,
-      "selectable": true,
-      "draggable": true,
-      "data": {
-        "label": "MCMT Gate",
-        "inputs": [
-          {
-            "id": "195834ff-e717-49d9-b75d-cfd78141ef99",
-            "edgeId": "52b6307e-a576-4eb8-9353-d9520a6fca1d",
-            "identifiers": [
-              "q230627"
-            ],
-            "targetHandle": "quantumHandleInput0cc8b568f-41df-4649-86b8-a4b075f389aa"
-          },
-          {
-            "id": "1a796c5e-f5b9-4bbc-979b-8073c39e02a4",
-            "edgeId": "c4325147-b2a1-4298-96a7-4cc0f6448d03",
-            "identifiers": [
-              "q230627"
-            ],
-            "targetHandle": "quantumHandleInput1cc8b568f-41df-4649-86b8-a4b075f389aa"
-          },
-          {
-            "id": "b0c30475-fbf1-4ce4-b083-c7b828068fee",
-            "edgeId": "80e788f5-2ec3-42d0-baf0-ab7382dfcc11",
-            "identifiers": [
-              "q230627"
-            ],
-            "targetHandle": "quantumHandleInput2cc8b568f-41df-4649-86b8-a4b075f389aa"
-          }
-        ],
-        "outputs": [],
-        "children": [],
-        "implementation": "",
-        "implementationType": "",
-        "uncomputeImplementationType": "",
-        "uncomputeImplementation": "",
-        "completionGuaranteed": true,
-        "compactOptions": [
-          false,
-          true
-        ],
-        "description": "Multi-Controlled Multi-Target Gate. Applies a base gate to multiple targets using multiple controls.",
-        "icon": "PaletteIcon_MCMT.png",
-        "identifiers": [
-          "q230627"
-        ],
-        "inputTypes": [
-          "any",
-          "any",
-          "any"
-        ],
-        "outputTypes": [],
-        "numControls": "2",
-        "parameter": 0,
-        "baseGate": "z",
-        "numTargets": "1"
-      },
-      "width": 320,
-      "height": 558,
-      "positionAbsolute": {
-        "x": 1485,
-        "y": 30
-      },
-      "dragging": false
-    },
-    {
-      "id": "5261d7a1-6b2e-4af5-969f-16c7241a3f7c",
-      "type": "gateNode",
-      "position": {
-        "x": 1890,
-        "y": 45
-      },
-      "selected": false,
-      "selectable": true,
-      "draggable": true,
-      "data": {
-        "label": "X",
-        "inputs": [
-          {
-            "id": "cc8b568f-41df-4649-86b8-a4b075f389aa",
-            "edgeId": "c8f01209-8cea-4c70-b5dd-c0b3eecd96eb",
-            "identifiers": [
-              "q230627"
-            ],
-            "targetHandle": "quantumHandleGateInput05261d7a1-6b2e-4af5-969f-16c7241a3f7c"
-          }
-        ],
-        "outputs": [],
-        "children": [],
-        "implementation": "",
-        "implementationType": "",
-        "uncomputeImplementationType": "",
-        "uncomputeImplementation": "",
-        "completionGuaranteed": true,
-        "compactOptions": [
-          true,
-          false
-        ],
-        "description": "Pauli-X gate: flips the state.",
-        "icon": [
-          "pauliX.png",
-          "PaletteIcon_X_Beginner.png"
-        ],
-        "identifiers": [
-          "q230627"
-        ],
-        "inputTypes": [
-          "any"
-        ],
-        "outputTypes": [],
-        "parameter": "0"
-      },
-      "width": 110,
-      "height": 110,
-      "positionAbsolute": {
-        "x": 1890,
-        "y": 45
-      },
-      "dragging": false
-    },
-    {
-      "id": "f9db3b4a-cb9c-4701-8d76-8ca084409689",
-      "type": "gateNode",
-      "position": {
-        "x": 1890,
-        "y": 195
-      },
-      "selected": false,
-      "selectable": true,
-      "draggable": true,
-      "data": {
-        "label": "X",
-        "inputs": [
-          {
-            "id": "cc8b568f-41df-4649-86b8-a4b075f389aa",
-            "edgeId": "0640ec3f-49cb-4263-8cb9-662739b6b2ff",
-            "identifiers": [
-              "q230627"
-            ],
-            "targetHandle": "quantumHandleGateInput0f9db3b4a-cb9c-4701-8d76-8ca084409689"
-          }
-        ],
-        "outputs": [],
-        "children": [],
-        "implementation": "",
-        "implementationType": "",
-        "uncomputeImplementationType": "",
-        "uncomputeImplementation": "",
-        "completionGuaranteed": true,
-        "compactOptions": [
-          true,
-          false
-        ],
-        "description": "Pauli-X gate: flips the state.",
-        "icon": [
-          "pauliX.png",
-          "PaletteIcon_X_Beginner.png"
-        ],
-        "identifiers": [
-          "q230627"
-        ],
-        "inputTypes": [
-          "any"
-        ],
-        "outputTypes": [],
-        "parameter": "0"
-      },
-      "width": 110,
-      "height": 110,
-      "positionAbsolute": {
-        "x": 1890,
-        "y": 195
-      },
-      "dragging": false
-    },
-    {
-      "id": "ea9df284-777e-4f41-9dae-d235d97b5429",
-      "type": "gateNode",
-      "position": {
-        "x": 1890,
-        "y": 345
-      },
-      "selected": false,
-      "selectable": true,
-      "draggable": true,
-      "data": {
-        "label": "X",
-        "inputs": [
-          {
-            "id": "cc8b568f-41df-4649-86b8-a4b075f389aa",
-            "edgeId": "aa30f618-7697-4cd1-ab93-b30303e2996b",
-            "identifiers": [
-              "q230627"
-            ],
-            "targetHandle": "quantumHandleGateInput0ea9df284-777e-4f41-9dae-d235d97b5429"
-          }
-        ],
-        "outputs": [],
-        "children": [],
-        "implementation": "",
-        "implementationType": "",
-        "uncomputeImplementationType": "",
-        "uncomputeImplementation": "",
-        "completionGuaranteed": true,
-        "compactOptions": [
-          true,
-          false
-        ],
-        "description": "Pauli-X gate: flips the state.",
-        "icon": [
-          "pauliX.png",
-          "PaletteIcon_X_Beginner.png"
-        ],
-        "identifiers": [
-          "q230627"
-        ],
-        "inputTypes": [
-          "any"
-        ],
-        "outputTypes": [],
-        "parameter": "0"
-      },
-      "width": 110,
-      "height": 110,
-      "positionAbsolute": {
-        "x": 1890,
-        "y": 345
-      },
-      "dragging": false
-    },
-    {
-      "id": "bac03168-b84e-4418-b976-878e0790a541",
-      "type": "gateNode",
-      "position": {
-        "x": 2115,
-        "y": 45
-      },
-      "selected": false,
-      "selectable": true,
-      "draggable": true,
-      "data": {
-        "label": "H",
-        "inputs": [
-          {
-            "id": "5261d7a1-6b2e-4af5-969f-16c7241a3f7c",
-            "edgeId": "017921bd-9aa1-4e62-b0e0-b1b1dc10b6a6",
-            "identifiers": [
-              "q230627"
-            ],
-            "targetHandle": "quantumHandleGateInput0bac03168-b84e-4418-b976-878e0790a541"
-          }
-        ],
-        "outputs": [],
-        "children": [],
-        "implementation": "",
-        "implementationType": "",
-        "uncomputeImplementationType": "",
-        "uncomputeImplementation": "",
-        "completionGuaranteed": true,
-        "compactOptions": [
-          true,
-          false
-        ],
-        "description": "Creates superposition.",
-        "icon": [
-          "hadamard.png",
-          "PaletteIcon_Hadamard_Beginner.png"
-        ],
-        "identifiers": [
-          "q230627"
-        ],
-        "inputTypes": [
-          "any"
-        ],
-        "outputTypes": [],
-        "parameter": "0"
-      },
-      "width": 110,
-      "height": 110,
-      "positionAbsolute": {
-        "x": 2115,
-        "y": 45
-      },
-      "dragging": false
-    },
-    {
-      "id": "18c8f1dc-c9a5-42cd-bbd6-b87fce3cbaa7",
-      "type": "gateNode",
-      "position": {
-        "x": 2115,
-        "y": 195
-      },
-      "selected": false,
-      "selectable": true,
-      "draggable": true,
-      "data": {
-        "label": "H",
-        "inputs": [
-          {
-            "id": "f9db3b4a-cb9c-4701-8d76-8ca084409689",
-            "edgeId": "ba07b005-c4db-4ed7-afb8-5d171051666a",
-            "identifiers": [
-              "q230627"
-            ],
-            "targetHandle": "quantumHandleGateInput018c8f1dc-c9a5-42cd-bbd6-b87fce3cbaa7"
-          }
-        ],
-        "outputs": [],
-        "children": [],
-        "implementation": "",
-        "implementationType": "",
-        "uncomputeImplementationType": "",
-        "uncomputeImplementation": "",
-        "completionGuaranteed": true,
-        "compactOptions": [
-          true,
-          false
-        ],
-        "description": "Creates superposition.",
-        "icon": [
-          "hadamard.png",
-          "PaletteIcon_Hadamard_Beginner.png"
-        ],
-        "identifiers": [
-          "q230627"
-        ],
-        "inputTypes": [
-          "any"
-        ],
-        "outputTypes": [],
-        "parameter": "0"
-      },
-      "width": 110,
-      "height": 110,
-      "positionAbsolute": {
-        "x": 2115,
-        "y": 195
-      },
-      "dragging": false
-    },
-    {
-      "id": "13b6a27f-4c90-45c9-bc02-c68a1b340df5",
-      "type": "gateNode",
-      "position": {
-        "x": 2115,
-        "y": 345
-      },
-      "selected": false,
-      "selectable": true,
-      "draggable": true,
-      "data": {
-        "label": "H",
-        "inputs": [
-          {
-            "id": "ea9df284-777e-4f41-9dae-d235d97b5429",
-            "edgeId": "a8d62817-e3df-4c5b-9dd9-9963e4f280c1",
-            "identifiers": [
-              "q230627"
-            ],
-            "targetHandle": "quantumHandleGateInput013b6a27f-4c90-45c9-bc02-c68a1b340df5"
-          }
-        ],
-        "outputs": [],
-        "children": [],
-        "implementation": "",
-        "implementationType": "",
-        "uncomputeImplementationType": "",
-        "uncomputeImplementation": "",
-        "completionGuaranteed": true,
-        "compactOptions": [
-          true,
-          false
-        ],
-        "description": "Creates superposition.",
-        "icon": [
-          "hadamard.png",
-          "PaletteIcon_Hadamard_Beginner.png"
-        ],
-        "identifiers": [
-          "q230627"
-        ],
-        "inputTypes": [
-          "any"
-        ],
-        "outputTypes": [],
-        "parameter": "0"
-      },
-      "width": 110,
-      "height": 110,
-      "positionAbsolute": {
-        "x": 2115,
-        "y": 345
-      },
-      "dragging": false
-    },
-    {
-      "id": "35ab1807-45d7-4b1d-aa93-486383748620",
+      "id": "3acf41fa-6aae-4772-abc5-996e0a00dac5",
       "type": "mergerNode",
       "position": {
-        "x": 2310,
-        "y": 120
+        "x": 3420,
+        "y": 165
       },
       "selected": false,
       "selectable": true,
@@ -1456,28 +1456,28 @@
         "label": "Merger",
         "inputs": [
           {
-            "id": "bac03168-b84e-4418-b976-878e0790a541",
-            "edgeId": "466f4754-bfdc-4f0e-befd-6d2ae90854e0",
+            "id": "50041f66-c51a-4f77-95f9-c4dd819e22cc",
+            "edgeId": "704c78de-2f6c-4988-83fd-42a69bda964d",
             "identifiers": [
               "q230627"
             ],
-            "targetHandle": "quantumHandleMergerInput035ab1807-45d7-4b1d-aa93-486383748620"
+            "targetHandle": "quantumHandleMergerInput03acf41fa-6aae-4772-abc5-996e0a00dac5"
           },
           {
-            "id": "18c8f1dc-c9a5-42cd-bbd6-b87fce3cbaa7",
-            "edgeId": "a8504693-4dbc-437a-883e-0f92dd545b77",
+            "id": "1907b36e-3294-4954-8066-af235678634b",
+            "edgeId": "d513626f-37ed-434c-9c07-608a79acad04",
             "identifiers": [
               "q230627"
             ],
-            "targetHandle": "quantumHandleMergerInput135ab1807-45d7-4b1d-aa93-486383748620"
+            "targetHandle": "quantumHandleMergerInput13acf41fa-6aae-4772-abc5-996e0a00dac5"
           },
           {
-            "id": "13b6a27f-4c90-45c9-bc02-c68a1b340df5",
-            "edgeId": "d2b80832-ae67-443d-9438-ea9b972539e9",
+            "id": "62359718-999b-4b5a-867a-274ba260d858",
+            "edgeId": "8937f9ad-b9c0-474e-a365-a27e79cf536a",
             "identifiers": [
               "q230627"
             ],
-            "targetHandle": "quantumHandleMergerInput235ab1807-45d7-4b1d-aa93-486383748620"
+            "targetHandle": "quantumHandleMergerInput23acf41fa-6aae-4772-abc5-996e0a00dac5"
           }
         ],
         "outputs": [],
@@ -1507,16 +1507,16 @@
       "width": 170,
       "height": 205,
       "positionAbsolute": {
-        "x": 2310,
-        "y": 120
+        "x": 3420,
+        "y": 165
       },
       "dragging": false
     },
     {
-      "id": "2275096b-196a-4fe2-b473-ed91c72b6041",
+      "id": "975640c8-19d4-483e-b13e-3793de268689",
       "type": "measurementNode",
       "position": {
-        "x": 2580,
+        "x": 3765,
         "y": 45
       },
       "selected": true,
@@ -1526,12 +1526,12 @@
         "label": "Measurement",
         "inputs": [
           {
-            "id": "35ab1807-45d7-4b1d-aa93-486383748620",
-            "edgeId": "1fd74abf-c586-4e1c-91c3-aac22b5a326e",
+            "id": "3acf41fa-6aae-4772-abc5-996e0a00dac5",
+            "edgeId": "bb07b6e5-f49a-4778-ad81-1f592b208334",
             "identifiers": [
               "q230627"
             ],
-            "targetHandle": "quantumHandleMeasurementInput02275096b-196a-4fe2-b473-ed91c72b6041"
+            "targetHandle": "quantumHandleMeasurementInput0975640c8-19d4-483e-b13e-3793de268689"
           }
         ],
         "outputs": [],
@@ -1563,7 +1563,7 @@
       "width": 320,
       "height": 440,
       "positionAbsolute": {
-        "x": 2580,
+        "x": 3765,
         "y": 45
       },
       "dragging": false
@@ -1571,12 +1571,12 @@
   ],
   "edges": [
     {
-      "source": "35ab1807-45d7-4b1d-aa93-486383748620",
-      "sourceHandle": "quantumHandleMergerOutput035ab1807-45d7-4b1d-aa93-486383748620",
-      "target": "2275096b-196a-4fe2-b473-ed91c72b6041",
-      "targetHandle": "quantumHandleMeasurementInput02275096b-196a-4fe2-b473-ed91c72b6041",
+      "source": "3acf41fa-6aae-4772-abc5-996e0a00dac5",
+      "sourceHandle": "quantumHandleMergerOutput03acf41fa-6aae-4772-abc5-996e0a00dac5",
+      "target": "975640c8-19d4-483e-b13e-3793de268689",
+      "targetHandle": "quantumHandleMeasurementInput0975640c8-19d4-483e-b13e-3793de268689",
       "type": "quantumEdge",
-      "id": "1fd74abf-c586-4e1c-91c3-aac22b5a326e",
+      "id": "bb07b6e5-f49a-4778-ad81-1f592b208334",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -1586,12 +1586,12 @@
       }
     },
     {
-      "source": "13b6a27f-4c90-45c9-bc02-c68a1b340df5",
-      "sourceHandle": "quantumHandleGateOutput013b6a27f-4c90-45c9-bc02-c68a1b340df5",
-      "target": "35ab1807-45d7-4b1d-aa93-486383748620",
-      "targetHandle": "quantumHandleMergerInput235ab1807-45d7-4b1d-aa93-486383748620",
+      "source": "62359718-999b-4b5a-867a-274ba260d858",
+      "sourceHandle": "quantumHandleGateOutput062359718-999b-4b5a-867a-274ba260d858",
+      "target": "3acf41fa-6aae-4772-abc5-996e0a00dac5",
+      "targetHandle": "quantumHandleMergerInput23acf41fa-6aae-4772-abc5-996e0a00dac5",
       "type": "quantumEdge",
-      "id": "d2b80832-ae67-443d-9438-ea9b972539e9",
+      "id": "8937f9ad-b9c0-474e-a365-a27e79cf536a",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -1601,12 +1601,12 @@
       }
     },
     {
-      "source": "18c8f1dc-c9a5-42cd-bbd6-b87fce3cbaa7",
-      "sourceHandle": "quantumHandleGateOutput018c8f1dc-c9a5-42cd-bbd6-b87fce3cbaa7",
-      "target": "35ab1807-45d7-4b1d-aa93-486383748620",
-      "targetHandle": "quantumHandleMergerInput135ab1807-45d7-4b1d-aa93-486383748620",
+      "source": "1907b36e-3294-4954-8066-af235678634b",
+      "sourceHandle": "quantumHandleGateOutput01907b36e-3294-4954-8066-af235678634b",
+      "target": "3acf41fa-6aae-4772-abc5-996e0a00dac5",
+      "targetHandle": "quantumHandleMergerInput13acf41fa-6aae-4772-abc5-996e0a00dac5",
       "type": "quantumEdge",
-      "id": "a8504693-4dbc-437a-883e-0f92dd545b77",
+      "id": "d513626f-37ed-434c-9c07-608a79acad04",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -1616,12 +1616,12 @@
       }
     },
     {
-      "source": "bac03168-b84e-4418-b976-878e0790a541",
-      "sourceHandle": "quantumHandleGateOutput0bac03168-b84e-4418-b976-878e0790a541",
-      "target": "35ab1807-45d7-4b1d-aa93-486383748620",
-      "targetHandle": "quantumHandleMergerInput035ab1807-45d7-4b1d-aa93-486383748620",
+      "source": "50041f66-c51a-4f77-95f9-c4dd819e22cc",
+      "sourceHandle": "quantumHandleGateOutput050041f66-c51a-4f77-95f9-c4dd819e22cc",
+      "target": "3acf41fa-6aae-4772-abc5-996e0a00dac5",
+      "targetHandle": "quantumHandleMergerInput03acf41fa-6aae-4772-abc5-996e0a00dac5",
       "type": "quantumEdge",
-      "id": "466f4754-bfdc-4f0e-befd-6d2ae90854e0",
+      "id": "704c78de-2f6c-4988-83fd-42a69bda964d",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -1631,12 +1631,12 @@
       }
     },
     {
-      "source": "ea9df284-777e-4f41-9dae-d235d97b5429",
-      "sourceHandle": "quantumHandleGateOutput0ea9df284-777e-4f41-9dae-d235d97b5429",
-      "target": "13b6a27f-4c90-45c9-bc02-c68a1b340df5",
-      "targetHandle": "quantumHandleGateInput013b6a27f-4c90-45c9-bc02-c68a1b340df5",
+      "source": "40f258e0-5e76-44d1-8c29-0b4c7f4b356d",
+      "sourceHandle": "quantumHandleGateOutput040f258e0-5e76-44d1-8c29-0b4c7f4b356d",
+      "target": "62359718-999b-4b5a-867a-274ba260d858",
+      "targetHandle": "quantumHandleGateInput062359718-999b-4b5a-867a-274ba260d858",
       "type": "quantumEdge",
-      "id": "a8d62817-e3df-4c5b-9dd9-9963e4f280c1",
+      "id": "1c151af2-3221-438e-8d27-3c07a8b5008c",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -1646,12 +1646,12 @@
       }
     },
     {
-      "source": "f9db3b4a-cb9c-4701-8d76-8ca084409689",
-      "sourceHandle": "quantumHandleGateOutput0f9db3b4a-cb9c-4701-8d76-8ca084409689",
-      "target": "18c8f1dc-c9a5-42cd-bbd6-b87fce3cbaa7",
-      "targetHandle": "quantumHandleGateInput018c8f1dc-c9a5-42cd-bbd6-b87fce3cbaa7",
+      "source": "71d0963a-1e7e-4a64-bccd-799bb62719fa",
+      "sourceHandle": "quantumHandleGateOutput071d0963a-1e7e-4a64-bccd-799bb62719fa",
+      "target": "1907b36e-3294-4954-8066-af235678634b",
+      "targetHandle": "quantumHandleGateInput01907b36e-3294-4954-8066-af235678634b",
       "type": "quantumEdge",
-      "id": "ba07b005-c4db-4ed7-afb8-5d171051666a",
+      "id": "72b51a57-bfc1-497e-992f-51dd722624a8",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -1661,12 +1661,12 @@
       }
     },
     {
-      "source": "5261d7a1-6b2e-4af5-969f-16c7241a3f7c",
-      "sourceHandle": "quantumHandleGateOutput05261d7a1-6b2e-4af5-969f-16c7241a3f7c",
-      "target": "bac03168-b84e-4418-b976-878e0790a541",
-      "targetHandle": "quantumHandleGateInput0bac03168-b84e-4418-b976-878e0790a541",
+      "source": "210c6cbc-38c8-4adc-8d88-05ff8028bf7e",
+      "sourceHandle": "quantumHandleGateOutput0210c6cbc-38c8-4adc-8d88-05ff8028bf7e",
+      "target": "50041f66-c51a-4f77-95f9-c4dd819e22cc",
+      "targetHandle": "quantumHandleGateInput050041f66-c51a-4f77-95f9-c4dd819e22cc",
       "type": "quantumEdge",
-      "id": "017921bd-9aa1-4e62-b0e0-b1b1dc10b6a6",
+      "id": "15db2f50-ae7b-4689-a566-b99f9f704e1d",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -1676,12 +1676,12 @@
       }
     },
     {
-      "source": "cc8b568f-41df-4649-86b8-a4b075f389aa",
-      "sourceHandle": "quantumHandleOutput2cc8b568f-41df-4649-86b8-a4b075f389aa",
-      "target": "ea9df284-777e-4f41-9dae-d235d97b5429",
-      "targetHandle": "quantumHandleGateInput0ea9df284-777e-4f41-9dae-d235d97b5429",
+      "source": "12e26ce7-03fc-4871-9644-1386669ca426",
+      "sourceHandle": "quantumHandleOutput212e26ce7-03fc-4871-9644-1386669ca426",
+      "target": "40f258e0-5e76-44d1-8c29-0b4c7f4b356d",
+      "targetHandle": "quantumHandleGateInput040f258e0-5e76-44d1-8c29-0b4c7f4b356d",
       "type": "quantumEdge",
-      "id": "aa30f618-7697-4cd1-ab93-b30303e2996b",
+      "id": "a60e6d13-3929-4501-9481-e9330353404e",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -1691,12 +1691,12 @@
       }
     },
     {
-      "source": "cc8b568f-41df-4649-86b8-a4b075f389aa",
-      "sourceHandle": "quantumHandleOutput1cc8b568f-41df-4649-86b8-a4b075f389aa",
-      "target": "f9db3b4a-cb9c-4701-8d76-8ca084409689",
-      "targetHandle": "quantumHandleGateInput0f9db3b4a-cb9c-4701-8d76-8ca084409689",
+      "source": "12e26ce7-03fc-4871-9644-1386669ca426",
+      "sourceHandle": "quantumHandleOutput112e26ce7-03fc-4871-9644-1386669ca426",
+      "target": "71d0963a-1e7e-4a64-bccd-799bb62719fa",
+      "targetHandle": "quantumHandleGateInput071d0963a-1e7e-4a64-bccd-799bb62719fa",
       "type": "quantumEdge",
-      "id": "0640ec3f-49cb-4263-8cb9-662739b6b2ff",
+      "id": "bd917958-0993-42bb-b821-5e38fc851652",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -1706,12 +1706,12 @@
       }
     },
     {
-      "source": "cc8b568f-41df-4649-86b8-a4b075f389aa",
-      "sourceHandle": "quantumHandleOutput0cc8b568f-41df-4649-86b8-a4b075f389aa",
-      "target": "5261d7a1-6b2e-4af5-969f-16c7241a3f7c",
-      "targetHandle": "quantumHandleGateInput05261d7a1-6b2e-4af5-969f-16c7241a3f7c",
+      "source": "12e26ce7-03fc-4871-9644-1386669ca426",
+      "sourceHandle": "quantumHandleOutput012e26ce7-03fc-4871-9644-1386669ca426",
+      "target": "210c6cbc-38c8-4adc-8d88-05ff8028bf7e",
+      "targetHandle": "quantumHandleGateInput0210c6cbc-38c8-4adc-8d88-05ff8028bf7e",
       "type": "quantumEdge",
-      "id": "c8f01209-8cea-4c70-b5dd-c0b3eecd96eb",
+      "id": "2426e5fc-333e-419e-93fe-50f05b1def47",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -1721,12 +1721,12 @@
       }
     },
     {
-      "source": "b0c30475-fbf1-4ce4-b083-c7b828068fee",
-      "sourceHandle": "quantumHandleGateOutput0b0c30475-fbf1-4ce4-b083-c7b828068fee",
-      "target": "cc8b568f-41df-4649-86b8-a4b075f389aa",
-      "targetHandle": "quantumHandleInput2cc8b568f-41df-4649-86b8-a4b075f389aa",
+      "source": "42688e31-813a-45bc-a082-da65ae06cafa",
+      "sourceHandle": "quantumHandleGateOutput042688e31-813a-45bc-a082-da65ae06cafa",
+      "target": "12e26ce7-03fc-4871-9644-1386669ca426",
+      "targetHandle": "quantumHandleInput212e26ce7-03fc-4871-9644-1386669ca426",
       "type": "quantumEdge",
-      "id": "80e788f5-2ec3-42d0-baf0-ab7382dfcc11",
+      "id": "910d8fd8-fd61-478d-ba8a-c07b7e96f1c7",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -1736,12 +1736,12 @@
       }
     },
     {
-      "source": "1a796c5e-f5b9-4bbc-979b-8073c39e02a4",
-      "sourceHandle": "quantumHandleGateOutput01a796c5e-f5b9-4bbc-979b-8073c39e02a4",
-      "target": "cc8b568f-41df-4649-86b8-a4b075f389aa",
-      "targetHandle": "quantumHandleInput1cc8b568f-41df-4649-86b8-a4b075f389aa",
+      "source": "87a50fd9-25a1-48a8-b61b-950f50ab09cb",
+      "sourceHandle": "quantumHandleGateOutput087a50fd9-25a1-48a8-b61b-950f50ab09cb",
+      "target": "12e26ce7-03fc-4871-9644-1386669ca426",
+      "targetHandle": "quantumHandleInput112e26ce7-03fc-4871-9644-1386669ca426",
       "type": "quantumEdge",
-      "id": "c4325147-b2a1-4298-96a7-4cc0f6448d03",
+      "id": "ac52d6e5-e44d-4fce-a283-074dd6bbefab",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -1751,12 +1751,12 @@
       }
     },
     {
-      "source": "195834ff-e717-49d9-b75d-cfd78141ef99",
-      "sourceHandle": "quantumHandleGateOutput0195834ff-e717-49d9-b75d-cfd78141ef99",
-      "target": "cc8b568f-41df-4649-86b8-a4b075f389aa",
-      "targetHandle": "quantumHandleInput0cc8b568f-41df-4649-86b8-a4b075f389aa",
+      "source": "92f6dbe3-0129-402e-9abf-adb386d51a7f",
+      "sourceHandle": "quantumHandleGateOutput092f6dbe3-0129-402e-9abf-adb386d51a7f",
+      "target": "12e26ce7-03fc-4871-9644-1386669ca426",
+      "targetHandle": "quantumHandleInput012e26ce7-03fc-4871-9644-1386669ca426",
       "type": "quantumEdge",
-      "id": "52b6307e-a576-4eb8-9353-d9520a6fca1d",
+      "id": "3f90ebb7-5c43-40bd-bfbe-cb2868fa161b",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -1766,12 +1766,12 @@
       }
     },
     {
-      "source": "1731f5bb-304f-41f5-93e4-e2abd40f7a6f",
-      "sourceHandle": "quantumHandleGateOutput01731f5bb-304f-41f5-93e4-e2abd40f7a6f",
-      "target": "b0c30475-fbf1-4ce4-b083-c7b828068fee",
-      "targetHandle": "quantumHandleGateInput0b0c30475-fbf1-4ce4-b083-c7b828068fee",
+      "source": "5bb6fdb5-1ebf-4850-9981-2c908ceb621a",
+      "sourceHandle": "quantumHandleGateOutput05bb6fdb5-1ebf-4850-9981-2c908ceb621a",
+      "target": "42688e31-813a-45bc-a082-da65ae06cafa",
+      "targetHandle": "quantumHandleGateInput042688e31-813a-45bc-a082-da65ae06cafa",
       "type": "quantumEdge",
-      "id": "3e9d60a8-6039-4056-b13f-ec4ccda2414e",
+      "id": "5fde717b-c3f5-40ae-9b0e-44a63fbb73aa",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -1781,12 +1781,12 @@
       }
     },
     {
-      "source": "9923943a-3845-4ba1-b472-b1883a8a8ce4",
-      "sourceHandle": "quantumHandleGateOutput09923943a-3845-4ba1-b472-b1883a8a8ce4",
-      "target": "1a796c5e-f5b9-4bbc-979b-8073c39e02a4",
-      "targetHandle": "quantumHandleGateInput01a796c5e-f5b9-4bbc-979b-8073c39e02a4",
+      "source": "989e5c7c-1227-4802-9248-f3a6b04a5d70",
+      "sourceHandle": "quantumHandleGateOutput0989e5c7c-1227-4802-9248-f3a6b04a5d70",
+      "target": "87a50fd9-25a1-48a8-b61b-950f50ab09cb",
+      "targetHandle": "quantumHandleGateInput087a50fd9-25a1-48a8-b61b-950f50ab09cb",
       "type": "quantumEdge",
-      "id": "13319faa-24c2-419a-a374-407f960ea784",
+      "id": "317d1ea2-c7c0-458a-bccb-39eb3a753843",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -1796,12 +1796,12 @@
       }
     },
     {
-      "source": "6c6c8260-f546-451f-b40d-71e02c277503",
-      "sourceHandle": "quantumHandleGateOutput06c6c8260-f546-451f-b40d-71e02c277503",
-      "target": "195834ff-e717-49d9-b75d-cfd78141ef99",
-      "targetHandle": "quantumHandleGateInput0195834ff-e717-49d9-b75d-cfd78141ef99",
+      "source": "f42c9d96-fd89-4a3d-89ec-b63ac4315874",
+      "sourceHandle": "quantumHandleGateOutput0f42c9d96-fd89-4a3d-89ec-b63ac4315874",
+      "target": "92f6dbe3-0129-402e-9abf-adb386d51a7f",
+      "targetHandle": "quantumHandleGateInput092f6dbe3-0129-402e-9abf-adb386d51a7f",
       "type": "quantumEdge",
-      "id": "9aaf5231-7558-40fb-93e8-29a0927ac37d",
+      "id": "a47a1eb6-210e-494b-8eb0-908dcea38f66",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -1811,12 +1811,12 @@
       }
     },
     {
-      "source": "3525a778-58ac-4ddf-8682-5f568e258c37",
-      "sourceHandle": "quantumHandleGateOutput03525a778-58ac-4ddf-8682-5f568e258c37",
-      "target": "1731f5bb-304f-41f5-93e4-e2abd40f7a6f",
-      "targetHandle": "quantumHandleGateInput01731f5bb-304f-41f5-93e4-e2abd40f7a6f",
+      "source": "ff97b518-f14a-469f-a5d0-6460446bf35c",
+      "sourceHandle": "quantumHandleGateOutput0ff97b518-f14a-469f-a5d0-6460446bf35c",
+      "target": "5bb6fdb5-1ebf-4850-9981-2c908ceb621a",
+      "targetHandle": "quantumHandleGateInput05bb6fdb5-1ebf-4850-9981-2c908ceb621a",
       "type": "quantumEdge",
-      "id": "9a8734af-a137-4b15-964a-8e1dd84d7a12",
+      "id": "3df89e11-c895-415e-a27f-d39ac9fe1775",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -1826,12 +1826,12 @@
       }
     },
     {
-      "source": "ec4e3c41-e102-4df7-80a2-c2eecba78144",
-      "sourceHandle": "quantumHandleGateOutput0ec4e3c41-e102-4df7-80a2-c2eecba78144",
-      "target": "9923943a-3845-4ba1-b472-b1883a8a8ce4",
-      "targetHandle": "quantumHandleGateInput09923943a-3845-4ba1-b472-b1883a8a8ce4",
+      "source": "9edc0b5b-a74a-408d-99aa-9a480cbdc032",
+      "sourceHandle": "quantumHandleGateOutput09edc0b5b-a74a-408d-99aa-9a480cbdc032",
+      "target": "989e5c7c-1227-4802-9248-f3a6b04a5d70",
+      "targetHandle": "quantumHandleGateInput0989e5c7c-1227-4802-9248-f3a6b04a5d70",
       "type": "quantumEdge",
-      "id": "776ed9f0-7e42-41d0-884b-b7735da2268a",
+      "id": "007b343f-879a-493f-afbe-e739ab5fbd16",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -1841,12 +1841,12 @@
       }
     },
     {
-      "source": "7753ba1a-b882-4bc0-bc27-583bde43c8f2",
-      "sourceHandle": "quantumHandleGateOutput07753ba1a-b882-4bc0-bc27-583bde43c8f2",
-      "target": "6c6c8260-f546-451f-b40d-71e02c277503",
-      "targetHandle": "quantumHandleGateInput06c6c8260-f546-451f-b40d-71e02c277503",
+      "source": "5ef6d766-b415-47e9-8269-c925ab6bba84",
+      "sourceHandle": "quantumHandleGateOutput05ef6d766-b415-47e9-8269-c925ab6bba84",
+      "target": "f42c9d96-fd89-4a3d-89ec-b63ac4315874",
+      "targetHandle": "quantumHandleGateInput0f42c9d96-fd89-4a3d-89ec-b63ac4315874",
       "type": "quantumEdge",
-      "id": "f7fb9191-c75e-462f-ad60-190ac888ff7f",
+      "id": "4ae9bc04-4171-4763-b3dc-428322095dd8",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -1856,12 +1856,12 @@
       }
     },
     {
-      "source": "75138862-3ab7-4a94-a018-0f3e30713d38",
-      "sourceHandle": "quantumHandleOutput275138862-3ab7-4a94-a018-0f3e30713d38",
-      "target": "3525a778-58ac-4ddf-8682-5f568e258c37",
-      "targetHandle": "quantumHandleGateInput03525a778-58ac-4ddf-8682-5f568e258c37",
+      "source": "2abc883e-c5f1-4ec5-9b45-19e00a5d68f5",
+      "sourceHandle": "quantumHandleOutput22abc883e-c5f1-4ec5-9b45-19e00a5d68f5",
+      "target": "ff97b518-f14a-469f-a5d0-6460446bf35c",
+      "targetHandle": "quantumHandleGateInput0ff97b518-f14a-469f-a5d0-6460446bf35c",
       "type": "quantumEdge",
-      "id": "7cd71e52-05d6-46fc-b663-4868d54bcf67",
+      "id": "1e67b0fe-6d70-4ab9-9a28-71f972312d6d",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -1871,12 +1871,12 @@
       }
     },
     {
-      "source": "75138862-3ab7-4a94-a018-0f3e30713d38",
-      "sourceHandle": "quantumHandleOutput175138862-3ab7-4a94-a018-0f3e30713d38",
-      "target": "ec4e3c41-e102-4df7-80a2-c2eecba78144",
-      "targetHandle": "quantumHandleGateInput0ec4e3c41-e102-4df7-80a2-c2eecba78144",
+      "source": "2abc883e-c5f1-4ec5-9b45-19e00a5d68f5",
+      "sourceHandle": "quantumHandleOutput12abc883e-c5f1-4ec5-9b45-19e00a5d68f5",
+      "target": "9edc0b5b-a74a-408d-99aa-9a480cbdc032",
+      "targetHandle": "quantumHandleGateInput09edc0b5b-a74a-408d-99aa-9a480cbdc032",
       "type": "quantumEdge",
-      "id": "c16d88b3-5c01-45f7-88dc-730611627096",
+      "id": "733cbf2d-cadb-4d71-8813-af2bce373496",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -1886,12 +1886,12 @@
       }
     },
     {
-      "source": "75138862-3ab7-4a94-a018-0f3e30713d38",
-      "sourceHandle": "quantumHandleOutput075138862-3ab7-4a94-a018-0f3e30713d38",
-      "target": "7753ba1a-b882-4bc0-bc27-583bde43c8f2",
-      "targetHandle": "quantumHandleGateInput07753ba1a-b882-4bc0-bc27-583bde43c8f2",
+      "source": "2abc883e-c5f1-4ec5-9b45-19e00a5d68f5",
+      "sourceHandle": "quantumHandleOutput02abc883e-c5f1-4ec5-9b45-19e00a5d68f5",
+      "target": "5ef6d766-b415-47e9-8269-c925ab6bba84",
+      "targetHandle": "quantumHandleGateInput05ef6d766-b415-47e9-8269-c925ab6bba84",
       "type": "quantumEdge",
-      "id": "a5e7d41b-238c-43bb-80be-e8b69583bfea",
+      "id": "755bc14c-0b04-43ad-b45b-4e6366601465",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -1901,12 +1901,12 @@
       }
     },
     {
-      "source": "334dbd13-0964-4820-ac3c-5954ebcdf90d",
-      "sourceHandle": "quantumHandleGateOutput0334dbd13-0964-4820-ac3c-5954ebcdf90d",
-      "target": "75138862-3ab7-4a94-a018-0f3e30713d38",
-      "targetHandle": "quantumHandleInput275138862-3ab7-4a94-a018-0f3e30713d38",
+      "source": "84f3950d-bf35-4d72-8098-34839b819313",
+      "sourceHandle": "quantumHandleGateOutput084f3950d-bf35-4d72-8098-34839b819313",
+      "target": "2abc883e-c5f1-4ec5-9b45-19e00a5d68f5",
+      "targetHandle": "quantumHandleInput22abc883e-c5f1-4ec5-9b45-19e00a5d68f5",
       "type": "quantumEdge",
-      "id": "d67eb545-b126-4454-9e5c-c0d46d75325a",
+      "id": "858e36ba-98a4-43d0-bd93-6352c4be402d",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -1916,12 +1916,12 @@
       }
     },
     {
-      "source": "5685d6a6-7af6-4e89-aeda-d6851d0af0d9",
-      "sourceHandle": "quantumHandleGateOutput05685d6a6-7af6-4e89-aeda-d6851d0af0d9",
-      "target": "75138862-3ab7-4a94-a018-0f3e30713d38",
-      "targetHandle": "quantumHandleInput175138862-3ab7-4a94-a018-0f3e30713d38",
+      "source": "a88873cb-45e4-4f93-9627-5615b11246ed",
+      "sourceHandle": "quantumHandleGateOutput0a88873cb-45e4-4f93-9627-5615b11246ed",
+      "target": "2abc883e-c5f1-4ec5-9b45-19e00a5d68f5",
+      "targetHandle": "quantumHandleInput12abc883e-c5f1-4ec5-9b45-19e00a5d68f5",
       "type": "quantumEdge",
-      "id": "917d1ef3-202e-419e-9abc-ee3152297651",
+      "id": "5a055790-3954-4fa3-9017-7e8bf6ea0cf4",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -1931,12 +1931,12 @@
       }
     },
     {
-      "source": "ef7a38f7-224f-4d54-b78c-9b7d4e4fee58",
-      "sourceHandle": "quantumHandleGateOutput0ef7a38f7-224f-4d54-b78c-9b7d4e4fee58",
-      "target": "75138862-3ab7-4a94-a018-0f3e30713d38",
-      "targetHandle": "quantumHandleInput075138862-3ab7-4a94-a018-0f3e30713d38",
+      "source": "3e7a4b2d-ee55-443e-8675-f21a7d96a76b",
+      "sourceHandle": "quantumHandleGateOutput03e7a4b2d-ee55-443e-8675-f21a7d96a76b",
+      "target": "2abc883e-c5f1-4ec5-9b45-19e00a5d68f5",
+      "targetHandle": "quantumHandleInput02abc883e-c5f1-4ec5-9b45-19e00a5d68f5",
       "type": "quantumEdge",
-      "id": "dc103965-5aa8-4f25-bfbf-7d55d48d71db",
+      "id": "5362ecaf-6476-44f0-b81c-7e81c6e01097",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -1946,12 +1946,12 @@
       }
     },
     {
-      "source": "da8b0765-b5a3-4aaf-ab6e-e1b9d974bf2f",
-      "sourceHandle": "quantumHandleGateOutput0da8b0765-b5a3-4aaf-ab6e-e1b9d974bf2f",
-      "target": "334dbd13-0964-4820-ac3c-5954ebcdf90d",
-      "targetHandle": "quantumHandleGateInput0334dbd13-0964-4820-ac3c-5954ebcdf90d",
+      "source": "24ae76f7-9e76-4938-8242-976527755e56",
+      "sourceHandle": "quantumHandleGateOutput024ae76f7-9e76-4938-8242-976527755e56",
+      "target": "84f3950d-bf35-4d72-8098-34839b819313",
+      "targetHandle": "quantumHandleGateInput084f3950d-bf35-4d72-8098-34839b819313",
       "type": "quantumEdge",
-      "id": "ca6dc4db-ffbe-4226-9c4e-9b996f01848d",
+      "id": "8458d02b-42f8-4236-815a-7e8126d7e398",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -1961,12 +1961,12 @@
       }
     },
     {
-      "source": "7c13b55c-f1db-4276-821f-8baa2dab74bb",
-      "sourceHandle": "quantumHandleGateOutput07c13b55c-f1db-4276-821f-8baa2dab74bb",
-      "target": "5685d6a6-7af6-4e89-aeda-d6851d0af0d9",
-      "targetHandle": "quantumHandleGateInput05685d6a6-7af6-4e89-aeda-d6851d0af0d9",
+      "source": "c3fa5763-e379-4052-b9e1-8110b6326b1e",
+      "sourceHandle": "quantumHandleGateOutput0c3fa5763-e379-4052-b9e1-8110b6326b1e",
+      "target": "a88873cb-45e4-4f93-9627-5615b11246ed",
+      "targetHandle": "quantumHandleGateInput0a88873cb-45e4-4f93-9627-5615b11246ed",
       "type": "quantumEdge",
-      "id": "14f672bc-1b87-43e5-a478-246c5041b413",
+      "id": "88b912cf-834e-4fa7-ac43-1a566e878974",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -1976,12 +1976,12 @@
       }
     },
     {
-      "source": "56e95cd8-214b-4faa-ac46-4a8174d5064d",
-      "sourceHandle": "quantumHandleGateOutput056e95cd8-214b-4faa-ac46-4a8174d5064d",
-      "target": "ef7a38f7-224f-4d54-b78c-9b7d4e4fee58",
-      "targetHandle": "quantumHandleGateInput0ef7a38f7-224f-4d54-b78c-9b7d4e4fee58",
+      "source": "59339a6c-2429-4f09-96c9-2fad14554027",
+      "sourceHandle": "quantumHandleGateOutput059339a6c-2429-4f09-96c9-2fad14554027",
+      "target": "3e7a4b2d-ee55-443e-8675-f21a7d96a76b",
+      "targetHandle": "quantumHandleGateInput03e7a4b2d-ee55-443e-8675-f21a7d96a76b",
       "type": "quantumEdge",
-      "id": "b75663a8-db97-4524-a7de-f6a723b114bd",
+      "id": "c62a1ef4-0f9b-4f28-8065-2e2dc61a809d",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -1993,10 +1993,10 @@
     {
       "source": "2b7e8f03-7ec7-48d3-9ce1-c546568ba172",
       "sourceHandle": "quantumHandleGateOutput02b7e8f03-7ec7-48d3-9ce1-c546568ba172",
-      "target": "da8b0765-b5a3-4aaf-ab6e-e1b9d974bf2f",
-      "targetHandle": "quantumHandleGateInput0da8b0765-b5a3-4aaf-ab6e-e1b9d974bf2f",
+      "target": "24ae76f7-9e76-4938-8242-976527755e56",
+      "targetHandle": "quantumHandleGateInput024ae76f7-9e76-4938-8242-976527755e56",
       "type": "quantumEdge",
-      "id": "84071655-12d5-4f5c-b55f-7118603207d6",
+      "id": "70e46e05-c96d-41f3-aa3e-28faeb059e2e",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -2008,10 +2008,10 @@
     {
       "source": "9c4730c5-bd1e-45b2-8bfa-e1497abc1bb2",
       "sourceHandle": "quantumHandleGateOutput09c4730c5-bd1e-45b2-8bfa-e1497abc1bb2",
-      "target": "7c13b55c-f1db-4276-821f-8baa2dab74bb",
-      "targetHandle": "quantumHandleGateInput07c13b55c-f1db-4276-821f-8baa2dab74bb",
+      "target": "c3fa5763-e379-4052-b9e1-8110b6326b1e",
+      "targetHandle": "quantumHandleGateInput0c3fa5763-e379-4052-b9e1-8110b6326b1e",
       "type": "quantumEdge",
-      "id": "9c82930d-7371-4a69-842a-fcd79507bec7",
+      "id": "5047508c-8fbe-4297-9192-1df59d8d23f6",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -2023,10 +2023,10 @@
     {
       "source": "0a3ff8ab-96b8-4465-8560-21e1a3f110d3",
       "sourceHandle": "quantumHandleGateOutput00a3ff8ab-96b8-4465-8560-21e1a3f110d3",
-      "target": "56e95cd8-214b-4faa-ac46-4a8174d5064d",
-      "targetHandle": "quantumHandleGateInput056e95cd8-214b-4faa-ac46-4a8174d5064d",
+      "target": "59339a6c-2429-4f09-96c9-2fad14554027",
+      "targetHandle": "quantumHandleGateInput059339a6c-2429-4f09-96c9-2fad14554027",
       "type": "quantumEdge",
-      "id": "59821c54-bd2c-40fe-9f13-42b9986937b6",
+      "id": "cf484890-5f80-4efe-905d-13fde3640a8f",
       "markerEnd": {
         "type": "arrowclosed",
         "width": 20,
@@ -2037,8 +2037,8 @@
     }
   ],
   "viewport": {
-    "x": -528.4573790125828,
-    "y": 220.60285239631287,
-    "zoom": 0.671021982498379
+    "x": -945,
+    "y": 258.5,
+    "zoom": 0.5
   }
 }
